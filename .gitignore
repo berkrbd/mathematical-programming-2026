@@ -1,0 +1,9 @@
+# NIST raw datasets (not for submission)
+part2/data/
+*.dat
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
