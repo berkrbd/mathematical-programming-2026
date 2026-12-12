@@ -2,6 +2,10 @@
 
 Resul & Eray — ortak çalışma deposu. Bu sürüm nihai teslim değildir.
 
+## Ortak çalışma planı
+
+[**Proje durum özeti, kalan görevler ve önerilen iş bölümü**](PROJE_DURUMU.md) — çalışmaya başlamadan önce okuyun.
+
 ## Part I — Mathematical modelling
 
 - [Detaylı çalışma notları (PDF)](part1/Math_Prog_Part_I_Detayli_Calisma_Notlari.pdf)
