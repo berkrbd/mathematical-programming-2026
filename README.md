@@ -8,12 +8,14 @@ Resul & Eray — ortak çalışma deposu. Bu sürüm nihai teslim değildir.
 
 ## Part I — Mathematical modelling
 
+- [İki sayfalık İngilizce teslim raporu (PDF)](part1/Part_I_Report.pdf)
+
 - [Detaylı çalışma notları (PDF)](part1/Math_Prog_Part_I_Detayli_Calisma_Notlari.pdf)
 - [Konu önerileri (PDF)](part1/Math_Prog_Part_I_Konu_Onerileri.pdf)
 
 Seçilen makale: Pichler & Farmer (2022), *Simultaneous supply and demand constraints in input–output networks: the case of Covid-19 in Germany, Italy, and Spain*. DOI: https://doi.org/10.1080/09535314.2021.1926934
 
-Konu, matematiksel model analizi ve detaylı çalışma notları hazır. En fazla iki sayfalık teslim raporu henüz yazılmadı.
+Konu, matematiksel model analizi, detaylı çalışma notları ve iki sayfalık İngilizce teslim raporu hazır. Sunum öncesi ortak okuma ve isim/öğrenci numarası kontrolü yapılacak.
 
 ## Part II — Gauss-Newton
 
@@ -42,7 +44,7 @@ Henüz başlanmadı.
 ## Çalışma durumu
 
 - [x] Part I konu ve makale seçimi, matematiksel analiz, çalışma PDF'i
-- [ ] Part I iki sayfalık teslim raporu
+- [x] Part I iki sayfalık teslim raporu
 - [x] Part II algoritma, modeller, Jacobian kontrolleri ve 27 ön deney
 - [ ] Part II kapsamlı deneyler, grafikler ve rapor
 - [ ] Part III minimum cost flow ve solver karşılaştırması

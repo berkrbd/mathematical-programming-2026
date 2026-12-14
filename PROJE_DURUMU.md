@@ -1,14 +1,14 @@
 # Proje durum özeti ve yapılacaklar
 
 **IE415 / IE515 Mathematical Programming — Fall 2026**  
-**Güncelleme: 12 Aralık 2026**  
+**Güncelleme: 14 Aralık 2026 (Part I raporu)**  
 Bu belge ortak çalışma ve görev takibi içindir; nihai teslim raporu değildir.
 
 ## 1. Projenin kapsamı
 
 | Bölüm | Puan | Durum |
 |---|---:|---|
-| Part I – Mathematical Modelling | 30 | Makale analizi hazır; teslim raporu yazılacak |
+| Part I – Mathematical Modelling | 30 | İki sayfalık İngilizce rapor hazır; ortak son kontrol ve demo kaldı |
 | Part II – Algorithm Implementation | 30 | Gauss-Newton kodu ve 27 ön deney hazır; kapsamlı deneyler devam edecek |
 | Part III – Optimization Solvers | 40 | Henüz başlanmadı |
 
@@ -35,7 +35,8 @@ Hoca iki kişilik çalışma, kısa sunum/demo ve her iki kişinin de üç böl�
 
 - [ ] İki kişinin de çalışma notlarını ve makalenin LP formülasyonlarını okuması.
 - [ ] Özellikle amaç fonksiyonları, varsayımlar, modelin sınırlamaları ve çözülebilirlik hakkındaki kendi değerlendirmelerimizin netleştirilmesi.
-- [ ] En fazla iki sayfalık teslim raporunun yazılması (İngilizce hazırlamak öneriliyor; yönergede dil şartı belirtilmemiş).
+- [x] [İki sayfalık İngilizce teslim raporu](part1/Part_I_Report.pdf) hazır.
+- [ ] Teslim öncesi iki grup üyesinin isim/öğrenci numarası gereksinimlerini ve raporu kontrol etmesi.
 - [ ] Makale atıflarının, denklemlerin ve kaynakların kontrolü; öğretici örnekleri makalenin gerçek bulgularıyla karıştırmamak.
 - [ ] Sunum için modelleri ve neden farklı ekonomik öncelikleri temsil ettiklerini anlatabilmek.
 
@@ -120,7 +121,7 @@ Bu paylaşım henüz kesin görev ataması değil. İki kişinin de tüm bölüm
 
 ## 6. Nihai teslim kontrolü
 
-- [ ] Part I maksimum iki sayfa.
+- [x] Part I maksimum iki sayfa.
 - [ ] Part II ve III deney raporları; yapılan çalışmalar, gerekçeler, gözlemler ve ilgili yerlerde kaynaklar.
 - [ ] Kodlar anlaşılır isimlendirilmiş ve açıklanmış.
 - [ ] İki grup üyesi de tüm modelleri ve sonuçları anlatabiliyor.
