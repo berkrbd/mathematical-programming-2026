@@ -1,0 +1,12 @@
+{
+  "data_provenance": "User-supplied NIST text (Gauss1 and DanWood pasted in chat; Hahn1 pasted attachment); all 492 x,y pairs matched archived transcription exactly. Not byte-level original file validation.",
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "max_iter": 200,
+  "default_tol": 1e-08,
+  "default_c1": 0.0001,
+  "default_rho": 0.5,
+  "accuracy_rss_relative": 1e-06,
+  "accuracy_parameter_relative": 0.001,
+  "runs": 153
+}

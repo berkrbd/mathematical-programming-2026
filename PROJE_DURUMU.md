@@ -1,7 +1,7 @@
 # Proje durum özeti ve yapılacaklar
 
 **IE415 / IE515 Mathematical Programming — Fall 2026**  
-**Güncelleme: 14 Aralık 2026 (Part I raporu)**  
+**Güncelleme: 14 Aralık 2026 (Part I ve Part II)**  
 Bu belge ortak çalışma ve görev takibi içindir; nihai teslim raporu değildir.
 
 ## 1. Projenin kapsamı
@@ -9,8 +9,8 @@ Bu belge ortak çalışma ve görev takibi içindir; nihai teslim raporu değild
 | Bölüm | Puan | Durum |
 |---|---:|---|
 | Part I – Mathematical Modelling | 30 | İki sayfalık İngilizce rapor hazır; ortak son kontrol ve demo kaldı |
-| Part II – Algorithm Implementation | 30 | Gauss-Newton kodu ve 27 ön deney hazır; kapsamlı deneyler devam edecek |
-| Part III – Optimization Solvers | 40 | Henüz başlanmadı |
+| Part II – Algorithm Implementation | 30 | 153 doğrulanmış deney, rapor ve çalışma notları hazır; büyük dosyaların GitHub aktarımı ve demo kaldı |
+| Part III – Optimization Solvers | 40 | Model ve HiGHS ön sonuçları main'de; uygulama PR #1'de |
 
 Hoca iki kişilik çalışma, kısa sunum/demo ve her iki kişinin de üç bölümü açıklayabilmesini istiyor. Değerlendirmede matematiksel modelleme, yapılan deneyler ve bunların açıklamaları öncelikli; yazılımın gereksiz yere karmaşıklaştırılması gerekmiyor.
 
@@ -41,6 +41,18 @@ Hoca iki kişilik çalışma, kısa sunum/demo ve her iki kişinin de üç böl�
 - [ ] Sunum için modelleri ve neden farklı ekonomik öncelikleri temsil ettiklerini anlatabilmek.
 
 ## 3. Part II — Gauss-Newton (30 puan)
+
+### 14 Aralık güncellemesi (öncelikli)
+
+- [x] 153 deney tamamlandı; 144 referans doğruluğu, 134 tolerans durması. Armijo + scaled stopping: 9/9 doğruluk ve 9/9 durma.
+- [x] 492 sayısal gözlem ikinci NIST metniyle eşleşti; tekrar deneylerinin CSV hash'leri aynı. Özgün .dat dosyası byte düzeyinde doğrulanmadı.
+- [x] Sabit adım, tolerans, linear solver ve Armijo rho taramaları; grafikler ve İngilizce PDF rapor yerelde tamamlandı.
+- [x] [Nihai kod ve rapor metni](part2/README.md), [doğrulama](part2/VERIFICATION.md), [toplu sonuçlar](part2/results_full/aggregate_summary.csv) GitHub'da.
+- [x] Türkçe çalışma PDF'i yerelde hazır.
+- [ ] PDF, PNG ve tam CSV arşivinin GitHub aktarımı.
+- [ ] İki grup üyesinin son okuması, kimlik bilgisi kontrolü ve demo.
+
+Aşağıdaki ilk plan ve pilot bulguları tarihsel kayıt olarak korunmuştur.
 
 Hoca algoritmayı ve üç problemi belirledi: DanWood, Gauss1, Hahn1. Yeni bir konu seçmemiz gerekmiyor. Özgün katkımız deney tasarımımız ve sonuçlara ilişkin matematiksel açıklamalarımız olacak.
 
@@ -95,6 +107,8 @@ python run_tests.py --data data --out results_recheck
 `results_recheck` ayrı çıktı dizini olarak seçildi; mevcut pilot sonuçlarının üzerine yazma. Ön deneylerde Gauss1 ve Hahn1 gözlemleri resmi metin sayfalarından aktarılmıştı. Bu nedenle özgün dosyalarla yeniden üretim henüz yapılması gereken bir doğrulama adımıdır. Ayrıntılar: [Part II README](part2/README.txt). Ham verileri repoya veya teslim ZIP'ine ekleme.
 
 ## 4. Part III — Minimum Cost Flow (40 puan)
+
+14 Aralık itibarıyla [ortak model ve HiGHS baseline](part3/README.md) main'de; [PR #1](https://github.com/berkrbd/mathematical-programming-2026/pull/1) uygulama altyapısını içeriyor. Aşağıdaki ilk plan tarihsel kayıt olarak korunmuştur.
 
 Henüz uygulama yapılmadı. Hoca üç instance ve en az iki LP solver ile deney yapılmasını istiyor. Akış değişkenleri sürekli olmalı; algoritma ve solver ayarlarını biz belirleyeceğiz.
 

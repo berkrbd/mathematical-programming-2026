@@ -19,6 +19,11 @@ Konu, matematiksel model analizi, detaylı çalışma notları ve iki sayfalık 
 
 ## Part II — Gauss-Newton
 
+- [Nihai çalışma ve çalıştırma talimatları](part2/README.md)
+- [İngilizce rapor metni](part2/REPORT.md)
+- [153 deneyin özet sonuçları](part2/results_full/aggregate_summary.csv)
+- [Veri ve sonuç doğrulama kaydı](part2/VERIFICATION.md)
+
 - `part2/gauss_newton.py`: genel Gauss-Newton, sabit adım ve Armijo backtracking.
 - `part2/problems.py`: NIST modelleri, analitik Jacobian ve veri okuyucu.
 - `part2/run_tests.py`: 27 ön deney.
@@ -35,18 +40,19 @@ python -m pip install numpy
 python run_tests.py --data data --out results
 ```
 
-Ham veri dosyaları proje yönergesi uyarınca bu depoya eklenmemiştir. Ön deneylerde kullanılan veri aktarımı ve doğrulama ayrıntıları Part II README dosyasındadır. Nihai sonuçlardan önce özgün NIST dosyalarıyla tekrar çalıştırılmalıdır. Ön deneyler dışında kapsamlı parametre taraması, grafikler ve teslim raporu henüz tamamlanmadı.
+Ham veri dosyaları proje yönergesi uyarınca bu depoya eklenmemiştir. Ön deneylerde kullanılan veri aktarımı ve doğrulama ayrıntıları Part II README dosyasındadır. Yeniden üretmek için NIST dosyaları yerel olarak indirilmelidir. Kapsamlı 153 deney, grafikler ve teslim raporu hazır. 492 gözlemin sayısal içeriği yeniden doğrulandı. Tam CSV, PNG ve PDF dosyalarının GitHub aktarımı henüz tamamlanmadı; rapor metni, kodlar ve toplu özet depoda.
 
 ## Part III
 
-Henüz başlanmadı.
+[Part III model ve ilk sonuçlar](part3/README.md). Ek kodlar Part III pull request'inde inceleniyor.
 
 ## Çalışma durumu
 
 - [x] Part I konu ve makale seçimi, matematiksel analiz, çalışma PDF'i
 - [x] Part I iki sayfalık teslim raporu
 - [x] Part II algoritma, modeller, Jacobian kontrolleri ve 27 ön deney
-- [ ] Part II kapsamlı deneyler, grafikler ve rapor
+- [x] Part II kapsamlı deneyler, grafikler ve rapor (yerel dosyalar hazır)
+- [ ] Part II PDF, PNG ve tam CSV dosyalarının GitHub aktarımı
 - [ ] Part III minimum cost flow ve solver karşılaştırması
 
 Bu depo grup içi çalışma içindir. Rapor ve kodlar daha sonra yönergeye uygun şekilde, ham veriler hariç, teslim edilecektir.
