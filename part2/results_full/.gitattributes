@@ -1,0 +1,4 @@
+# Preserve the verified CSV byte streams, including CRLF.
+summary.csv -text
+history.csv -text
+validation.csv -text

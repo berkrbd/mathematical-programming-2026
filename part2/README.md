@@ -25,3 +25,7 @@ python plot_results.py --data data --results results_recheck
 ```
 
 Do not overwrite the archived pilot or verified results. The verification compared all 492 numeric observations with the supplied NIST text, not the original files byte for byte. Near-machine-precision stopping decisions can vary with the NumPy/LAPACK environment. No runtime benchmark was conducted. See REPORT.md for methodology, references and limits.
+
+## Archive integrity
+
+The [SHA-256 manifest](ARCHIVE_SHA256.txt) records the exact ten remaining files from the prepared upload archive. After uploading, run `sha256sum -c part2/ARCHIVE_SHA256.txt` from the repository root (Git Bash on Windows), or compare individual files using PowerShell `Get-FileHash`. The CSV attributes preserve original line endings for byte-level verification. This manifest is not evidence that the pending files have already been uploaded.
