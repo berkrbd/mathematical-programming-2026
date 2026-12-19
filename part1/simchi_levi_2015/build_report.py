@@ -75,7 +75,7 @@ def lp_box(title, rows, note=None):
     if note:
         st.append(("SPAN", (0, len(data) - 1), (-1, len(data) - 1)))
     t.setStyle(TableStyle(st))
-    return t
+    return KeepTogether([t])
 
 
 def header_footer(c, doc):
@@ -119,11 +119,32 @@ S.append(P(
 
 S.append(P("2. The model [2, Appendices A and B]", h2))
 S.append(P(
-    "<b>Single-tier time-to-recover (ST-TTR) LP.</b> Plants <i>i</i> &#8712; <i>A</i> make vehicles "
-    "<i>j</i> &#8712; <i>V</i>. In disruption scenario <i>n</i>, <i>F</i> is the set of plant-vehicle links still "
-    "working and <i>t</i> is the given recovery time (TTR, in weeks). Data: capacity <i>c<sub>i</sub></i> and "
-    "demand <i>d<sub>j</sub></i> per week, inventory <i>s<sub>j</sub></i>, margin <i>f<sub>j</sub></i>. Variables "
-    "(continuous): production <i>y<sub>ij</sub></i> and lost demand <i>l<sub>j</sub></i> during the disruption."))
+    "<b>Single-tier time-to-recover (ST-TTR) LP.</b> One LP is solved for each disruption scenario <i>n</i> "
+    "(index dropped below). Notation:"))
+_rows = [
+    ("<i>A</i>, <i>V</i>", "plants (supplier sites) and final products (vehicles)", "sets"),
+    ("<i>F</i>", "plant-vehicle links still working in the scenario", "set"),
+    ("<i>t</i>", "time to recover (TTR) of the disrupted node", "weeks, given"),
+    ("<i>c<sub>i</sub></i>", "production capacity of plant <i>i</i>", "vehicles/week"),
+    ("<i>d<sub>j</sub></i>", "demand for vehicle <i>j</i>", "vehicles/week"),
+    ("<i>s<sub>j</sub></i>", "finished-goods inventory of vehicle <i>j</i>", "vehicles"),
+    ("<i>f<sub>j</sub></i>", "impact of one lost unit, e.g. profit margin", "$/vehicle"),
+    ("<i>y<sub>ij</sub></i>", "production of <i>j</i> at plant <i>i</i> during the disruption", "variable, &#8805; 0"),
+    ("<i>l<sub>j</sub></i>", "lost demand for <i>j</i> during the disruption", "variable, &#8805; 0"),
+]
+_cell = ParagraphStyle("cell", parent=body, fontSize=9, leading=12.4, spaceAfter=0, alignment=0)
+_hdr = ParagraphStyle("hdr", parent=_cell, fontName="Times-Bold")
+_data = [[P("Symbol", _hdr), P("Meaning", _hdr), P("Type / unit", _hdr)]] + \
+        [[P(a, _cell), P(b, _cell), P(c, _cell)] for a, b, c in _rows]
+_t = Table(_data, colWidths=[2.0 * cm, 10.6 * cm, 4.3 * cm], hAlign="LEFT")
+_t.setStyle(TableStyle([
+    ("LINEABOVE", (0, 0), (-1, 0), 0.8, TEAL), ("LINEBELOW", (0, 0), (-1, 0), 0.5, TEAL),
+    ("LINEBELOW", (0, -1), (-1, -1), 0.8, TEAL),
+    ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, BOX]),
+    ("TOPPADDING", (0, 0), (-1, -1), 0.4), ("BOTTOMPADDING", (0, 0), (-1, -1), 1.2),
+    ("VALIGN", (0, 0), (-1, -1), "MIDDLE")]))
+S.append(_t)
+S.append(Spacer(1, 4))
 S.append(lp_box("ST-TTR", [
     ("minimize", r"\sum_{j\in V} f_j\, l_j", r"\mathrm{weighted\ lost\ sales}"),
     ("subject to", r"\sum_{i:(i,j)\in F} y_{ij} + l_j \;\geq\; d_j\, t - s_j", r"\forall j\in V \quad \mathrm{(demand)}"),
