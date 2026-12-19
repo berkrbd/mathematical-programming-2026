@@ -1,7 +1,7 @@
 # Proje durum özeti ve yapılacaklar
 
 **IE415 / IE515 Mathematical Programming — Fall 2026**  
-**Güncelleme: 14 Aralık 2026 (Part I ve Part II)**  
+**Güncelleme: 19 Aralık 2026 (üç bölüm)**  
 Bu belge ortak çalışma ve görev takibi içindir; nihai teslim raporu değildir.
 
 ## 1. Projenin kapsamı
@@ -9,8 +9,8 @@ Bu belge ortak çalışma ve görev takibi içindir; nihai teslim raporu değild
 | Bölüm | Puan | Durum |
 |---|---:|---|
 | Part I – Mathematical Modelling | 30 | İki sayfalık İngilizce rapor hazır; ortak son kontrol ve demo kaldı |
-| Part II – Algorithm Implementation | 30 | 153 doğrulanmış deney, rapor ve çalışma notları hazır; büyük dosyaların GitHub aktarımı ve demo kaldı |
-| Part III – Optimization Solvers | 40 | Model ve HiGHS ön sonuçları main'de; uygulama PR #1'de |
+| Part II – Algorithm Implementation | 30 | 153 deney, rapor, tam arşiv ve çalışma notları hazır; son kontrol ve demo kaldı |
+| Part III – Optimization Solvers | 40 | HiGHS/CLP 414+414 deney, doğrulama ve PDF main'de; son kontrol ve demo kaldı |
 
 Hoca iki kişilik çalışma, kısa sunum/demo ve her iki kişinin de üç bölümü açıklayabilmesini istiyor. Değerlendirmede matematiksel modelleme, yapılan deneyler ve bunların açıklamaları öncelikli; yazılımın gereksiz yere karmaşıklaştırılması gerekmiyor.
 
@@ -49,7 +49,7 @@ Hoca iki kişilik çalışma, kısa sunum/demo ve her iki kişinin de üç böl�
 - [x] Sabit adım, tolerans, linear solver ve Armijo rho taramaları; grafikler ve İngilizce PDF rapor yerelde tamamlandı.
 - [x] [Nihai kod ve rapor metni](part2/README.md), [doğrulama](part2/VERIFICATION.md), [toplu sonuçlar](part2/results_full/aggregate_summary.csv) GitHub'da.
 - [x] Türkçe çalışma PDF'i yerelde hazır.
-- [ ] PDF, PNG ve tam CSV arşivinin GitHub aktarımı.
+- [x] PDF, PNG ve tam CSV arşivi main'de (19 Aralık).
 - [ ] İki grup üyesinin son okuması, kimlik bilgisi kontrolü ve demo.
 
 Aşağıdaki ilk plan ve pilot bulguları tarihsel kayıt olarak korunmuştur.
@@ -78,7 +78,7 @@ Kodlar: [gauss_newton.py](part2/gauss_newton.py), [problems.py](part2/problems.p
 
 Hahn1'de kötü Jacobian koşullanması ve adım seçimi önemli inceleme alanları. Durdurma kriterinin başarısı ile referans RSS'ye ulaşmak ayrı değerlendirilmeli. Ayrıca Gauss1'in sertifikalı çözümünden başlatılan Armijo deneyi 7 iterasyon ve 36 geri adım denemesi içeriyor; optimuma yakın bölgede sayısal hassasiyetin de incelenmesi gerekiyor. Bu sonuçlar ön deney kayıtlarıdır, nihai sonuçlar değildir.
 
-### Kalan işler (önerilen deney planı)
+### Tarihsel deney planı (14 Aralık öncesi)
 
 - [ ] Orijinal NIST .dat dosyalarını indirip 27 ön deneyi yeniden çalıştırmak; veri sayısı ve referans RSS'leri doğrulamak.
 - [ ] Sabit adım büyüklüğü karşılaştırması (ör. 0.25, 0.5, 1, 1.5).
@@ -89,7 +89,7 @@ Hahn1'de kötü Jacobian koşullanması ve adım seçimi önemli inceleme alanla
 - [ ] Başarılı ve başarısız deneyleri birlikte yorumlamak; iterasyon, RSS, parametre hatası ve durdurma durumunu karşılaştırmak.
 - [ ] Part II teslim raporunu yazmak, literatürü ilgili metin içi noktalarda belirtmek.
 
-Bu deney listesi hocanın birebir dayattığı bir liste değil; kapsamı yönetilebilir tutmak için önerimiz. Öncelik başlangıç, adım, tolerans ve sayısal koşullanma.
+Bu eski deney listesi artık kapsamlı arşiv ile karşılanmış olup özgün .dat byte doğrulaması hariç teknik deneyler tamamlandı. Bu deney listesi hocanın birebir dayattığı bir liste değil; kapsamı yönetilebilir tutmak için önerimiz. Öncelik başlangıç, adım, tolerans ve sayısal koşullanma.
 
 ### Kodları kendi bilgisayarında çalıştırma
 
@@ -108,20 +108,17 @@ python run_tests.py --data data --out results_recheck
 
 ## 4. Part III — Minimum Cost Flow (40 puan)
 
-14 Aralık itibarıyla [ortak model ve HiGHS baseline](part3/README.md) main'de; [PR #1](https://github.com/berkrbd/mathematical-programming-2026/pull/1) uygulama altyapısını içeriyor. Aşağıdaki ilk plan tarihsel kayıt olarak korunmuştur.
+19 Aralık itibarıyla [PR #1](https://github.com/berkrbd/mathematical-programming-2026/pull/1) main'e birleştirildi.
 
-Henüz uygulama yapılmadı. Hoca üç instance ve en az iki LP solver ile deney yapılmasını istiyor. Akış değişkenleri sürekli olmalı; algoritma ve solver ayarlarını biz belirleyeceğiz.
+- [x] Üç LEMON instance, ortak sürekli sparse LP modeli ve DIMACS okuyucu.
+- [x] HiGHS dual simplex/IPM ve COIN-OR CLP dual simplex/primal simplex/barrier.
+- [x] 18 baseline + 180 kontrollü + 216 solver-specific koşu; 405 optimal, 9 crossover-off status 4.
+- [x] Üç girdi için bağımsız exact optimum ve SHA-256 doğrulaması.
+- [x] Colab ortamında tüm 414 koşunun tekrarı; bütün konfigürasyonlar ve durumlar eşleşti, optimum amaç farkı en fazla 1.49e-8.
+- [x] [Teslim PDF'i](part3/Part_III_Minimum_Cost_Flow_Report.pdf), [kodlar](part3/README.md), [sonuçlar ve grafikler](part3/experiments/) ve [replay doğrulaması](part3/experiments/REPLAY_VERIFICATION.md).
+- [ ] Grup son okuması ve demo.
 
-### Kalan işler
-
-- [ ] [LEMON benchmark kaynağından](https://lemon.cs.elte.hu/trac/lemon/wiki/MinCostFlowData) gridgen_8_08a, gridgen_sr_08a ve road_flow_01_DC_a verilerini bulmak ve formatı incelemek.
-- [ ] Minimum cost flow LP modelini kurmak: toplam maliyet minimizasyonu, düğüm akış dengesi, alt/üst akış sınırları.
-- [ ] İki LP solver seçmek ve kurulum/lisans erişimini doğrulamak. Öneri: HiGHS ve Gurobi (akademik lisans mümkünse); nihai seçim yapılmadı.
-- [ ] Veri okuyucu ve solver'lar için ortak model yapısı geliştirmek.
-- [ ] Önce her instance'ı varsayılan solver ayarlarıyla çözmek; objective ve feasibility kontrollerini yapmak.
-- [ ] Desteklenen simplex / interior-point algoritmaları, presolve ve tolerans ayarlarıyla kontrollü deneyler yapmak.
-- [ ] Çözüm süresi, optimum maliyet, kısıt ihlalleri, iterasyon ve solver durumlarını karşılaştırmak. Aynı makine/benzer thread ayarları ve tekrarlı ölçümler tercih edilmeli.
-- [ ] Grafikler, matematiksel yorumlar, metin içi kaynaklar ve teslim raporunu hazırlamak.
+Crossover-off status 4, LP'nin infeasible olduğunu kanıtlamaz; kesin sayısal neden bilinmiyor. İki ortamın süreleri birleştirilmedi. Gurobi denenmedi; HiGHS ve CLP iki bağımsız LP solver gerekliliğini karşılıyor. Ham LEMON verileri depoda yok.
 
 ## 5. Önerilen iş bölümü — birlikte kesinleştirilecek
 
@@ -131,13 +128,13 @@ Henüz uygulama yapılmadı. Hoca üç instance ve en az iki LP solver ile deney
 | Eray | Part III veri setlerini ve solver seçeneklerini araştırmak; veri formatı ve LP modelini hazırlamak | Part III solver uygulaması ve deneyleri |
 | İkisi birlikte | Part I notlarını okumak; Part II ön deneylerini orijinal NIST dosyalarıyla doğrulamak | Karşılıklı kod/rapor kontrolü ve demo hazırlığı |
 
-Bu paylaşım henüz kesin görev ataması değil. İki kişinin de tüm bölümlere hâkim olması gerekiyor. Eray için ilk somut adım Part III verilerini bulup erişilebilirlik ve dosya biçimini kontrol etmek; ardından hangi iki solver'ın kurulup çalıştırılabileceğini belirlemek. Part III'e başlanırken Part II'nin genişletilmesi paralel yürüyebilir.
+Bu paylaşım henüz kesin görev ataması değil. İki kişinin de tüm bölümlere hâkim olması gerekiyor. Artık ortak öncelik üç bölümün karşılıklı kontrolü ve demo provasıdır.
 
 ## 6. Nihai teslim kontrolü
 
 - [x] Part I maksimum iki sayfa.
-- [ ] Part II ve III deney raporları; yapılan çalışmalar, gerekçeler, gözlemler ve ilgili yerlerde kaynaklar.
-- [ ] Kodlar anlaşılır isimlendirilmiş ve açıklanmış.
+- [x] Part II ve III deney raporları; yapılan çalışmalar, gerekçeler, gözlemler ve ilgili yerlerde kaynaklar.
+- [x] Kodlar ve çalıştırma talimatları main'de.
 - [ ] İki grup üyesi de tüm modelleri ve sonuçları anlatabiliyor.
 - [ ] Raporlar ve kodlar ZIP halinde, ham veri dosyaları hariç.
 - [ ] Son teslim tarihi ders duyurusundan teyit edildi (yönergede tarih belirtilmemiş).

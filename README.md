@@ -1,6 +1,6 @@
 # IE415 / IE515 — Mathematical Programming (Fall 2026)
 
-Resul & Eray — ortak çalışma deposu. Bu sürüm nihai teslim değildir.
+Resul & Eray — ortak çalışma deposu. 19 Aralık 2026 itibarıyla üç bölümün teknik çalışması hazır; grup son kontrolü ve ders teslimi bekliyor.
 
 ## Ortak çalışma planı
 
@@ -20,6 +20,7 @@ Konu, matematiksel model analizi, detaylı çalışma notları ve iki sayfalık 
 ## Part II — Gauss-Newton
 
 - [Nihai çalışma ve çalıştırma talimatları](part2/README.md)
+- [İngilizce teslim raporu (PDF)](part2/Part_II_Gauss_Newton_Report_Final.pdf)
 - [İngilizce rapor metni](part2/REPORT.md)
 - [153 deneyin özet sonuçları](part2/results_full/aggregate_summary.csv)
 - [Veri ve sonuç doğrulama kaydı](part2/VERIFICATION.md)
@@ -40,19 +41,27 @@ python -m pip install numpy
 python run_tests.py --data data --out results
 ```
 
-Ham veri dosyaları proje yönergesi uyarınca bu depoya eklenmemiştir. Ön deneylerde kullanılan veri aktarımı ve doğrulama ayrıntıları Part II README dosyasındadır. Yeniden üretmek için NIST dosyaları yerel olarak indirilmelidir. Kapsamlı 153 deney, grafikler ve teslim raporu hazır. 492 gözlemin sayısal içeriği yeniden doğrulandı. Tam CSV, PNG ve PDF dosyalarının GitHub aktarımı henüz tamamlanmadı; rapor metni, kodlar ve toplu özet depoda.
+Ham veri dosyaları proje yönergesi uyarınca bu depoya eklenmemiştir. Ön deneylerde kullanılan veri aktarımı ve doğrulama ayrıntıları Part II README dosyasındadır. Yeniden üretmek için NIST dosyaları yerel olarak indirilmelidir. Kapsamlı 153 deney, grafikler ve teslim raporu hazır. 492 gözlemin sayısal içeriği yeniden doğrulandı. Tam CSV, PNG ve PDF dosyaları GitHub'da; [tam sonuç arşivi](part2/results_full/) ve [Türkçe çalışma notları](part2/Part_II_Detayli_Calisma_Notlari.pdf) erişilebilir.
 
-## Part III
+## Part III — Minimum-cost flow
 
-[Part III model ve ilk sonuçlar](part3/README.md). Ek kodlar Part III pull request'inde inceleniyor.
+- [İngilizce teslim raporu (PDF)](part3/Part_III_Minimum_Cost_Flow_Report.pdf)
+- [Model, uygulama ve yeniden üretim talimatları](part3/README.md)
+- [İlk 414 deney](part3/experiments/) ve [bağımsız Colab tekrarı](part3/experiments/replay_2026-12-19/)
+- [Girdi optimalite doğrulaması](part3/experiments/INPUT_VERIFICATION.md) ve [tekrar karşılaştırması](part3/experiments/REPLAY_VERIFICATION.md)
+- [Colab notebook](part3/experiments/replay_colab.ipynb)
+
+HiGHS ve CLP ile toplam 414+414 çalışma: her ortamda 405 optimal, 9 crossover-off status 4; aynı konfigürasyonlar ve durumlar, amaç değerlerinde en fazla 1.49e-8 fark. [PR #1](https://github.com/berkrbd/mathematical-programming-2026/pull/1) main'e birleştirildi. Süre ölçümleri ortam bazında ayrı değerlendirilir.
 
 ## Çalışma durumu
 
 - [x] Part I konu ve makale seçimi, matematiksel analiz, çalışma PDF'i
 - [x] Part I iki sayfalık teslim raporu
 - [x] Part II algoritma, modeller, Jacobian kontrolleri ve 27 ön deney
-- [x] Part II kapsamlı deneyler, grafikler ve rapor (yerel dosyalar hazır)
-- [ ] Part II PDF, PNG ve tam CSV dosyalarının GitHub aktarımı
-- [ ] Part III minimum cost flow ve solver karşılaştırması
+- [x] Part II kapsamlı deneyler, grafikler, rapor ve GitHub arşivi
+- [x] Part III minimum-cost flow ve solver karşılaştırması, bağımsız tekrar
+- [ ] Grup kimlik bilgileri ve raporların son kontrolü
+- [ ] [Üç bölümün demo provası](DEMO_KILAVUZU.md)
+- [ ] Teslim tarihini teyit ve ders sistemine teslim
 
 Bu depo grup içi çalışma içindir. Rapor ve kodlar daha sonra yönergeye uygun şekilde, ham veriler hariç, teslim edilecektir.

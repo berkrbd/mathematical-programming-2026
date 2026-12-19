@@ -13,7 +13,7 @@ The technical study is complete: 153 runs including repeated controls, 144 refer
 - `run_experiments.py`, `plot_results.py`: full experiment suite and figure generation.
 - `results/`: preserved original pilot outputs.
 
-The separately prepared final archive also contains the complete per-run summary, iteration histories, six PNG figures and English PDF; the Turkish study PDF is separate. These larger files have not yet been transferred to GitHub. The report text and aggregate results above are available now. No raw input data are committed.
+The complete [per-run summary](results_full/summary.csv), [iteration history](results_full/history.csv), [six figures](results_full/figures/), [English PDF](Part_II_Gauss_Newton_Report_Final.pdf), and [Turkish study PDF](Part_II_Detayli_Calisma_Notlari.pdf) are present on main as of 19 December. No raw input data are committed.
 
 ## Reproduce locally
 
@@ -28,4 +28,4 @@ Do not overwrite the archived pilot or verified results. The verification compar
 
 ## Archive integrity
 
-The [SHA-256 manifest](ARCHIVE_SHA256.txt) records the exact ten remaining files from the prepared upload archive. After uploading, run `sha256sum -c part2/ARCHIVE_SHA256.txt` from the repository root (Git Bash on Windows), or compare individual files using PowerShell `Get-FileHash`. The CSV attributes preserve original line endings for byte-level verification. This manifest is not evidence that the pending files have already been uploaded.
+The [SHA-256 manifest](ARCHIVE_SHA256.txt) records the exact ten remaining files from the prepared upload archive. To verify the uploaded archive, run `sha256sum -c part2/ARCHIVE_SHA256.txt` from the repository root (Git Bash on Windows), or compare individual files using PowerShell `Get-FileHash`. The CSV attributes preserve original line endings for byte-level verification. The manifest allows a byte-level audit of the archived files; the files are present on main.
