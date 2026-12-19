@@ -29,6 +29,6 @@ These are preliminary single-solver results, not independent optimality verifica
 - [Controlled summary](experiments/analysis/controlled_summary.csv) · [specific summary](experiments/analysis/specific_summary.csv).
 - [Implementation and setup](IMPLEMENTATION.md).
 
-The archived results contain 405 optimal statuses and nine HiGHS IPM crossover-off status-4 outcomes. All 405 optimal-status records pass the archive consistency and feasibility-residual checks. CLP is the second independent LP solver; Gurobi remains optional and untested. Full solver replay on the original LEMON data, final team review and demo preparation remain pending.
+The archived results contain 405 optimal statuses and nine HiGHS IPM crossover-off status-4 outcomes. All 405 optimal-status records pass the archive consistency and feasibility-residual checks. CLP is the second independent LP solver; Gurobi remains optional and untested. The supplied raw LEMON files were independently verified with exact optimal objectives and zero feasibility violations on 19 December ([verification record](experiments/INPUT_VERIFICATION.md)). Full HiGHS/CLP replay, final team review and demo preparation remain pending.
 
 References: course project Part III; LEMON benchmark https://lemon.cs.elte.hu/trac/lemon/wiki/MinCostFlowData ; SciPy linprog documentation https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.linprog.html .
