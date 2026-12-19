@@ -36,5 +36,8 @@ if __name__ == "__main__":
     print("duals (<= form, k$ per unit):", r.ineqlin.marginals)
     for total in [100, 108, 110, 112, 160, 200, 230, 240]:
         print("capacity over horizon %3d -> Z* = %.0f k$" % (total, ttr_lp(total / TTR).fun))
+    for t in [0.3, 0.6, 0.8, 1.0, 2.0, 3.0]:
+        print("t = %.1f weeks -> z*(t) = %.0f k$  (formula max(0, 200t-120) = %.0f)"
+              % (t, ttr_lp(80, t).fun, max(0.0, 200 * t - 120)))
     r = tts_lp(80)
     print("TTS LP: t*=%.2f weeks (y_S=%.0f, y_U=%.0f)" % (r.x[2], r.x[0], r.x[1]))

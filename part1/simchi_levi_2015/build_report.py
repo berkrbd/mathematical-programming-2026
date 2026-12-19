@@ -112,7 +112,9 @@ S.append(P(
     "cause, by computing the firm's optimal response with a linear program (LP), and only then spend "
     "effort on probabilities for the exposed nodes. A node is a part or process at a supplier or Ford "
     "site; an edge is a material flow. The work received the 2014 INFORMS Daniel H. Wagner Prize for "
-    "Excellence in Operations Research Practice [3]."))
+    "Excellence in Operations Research Practice [3]. At Ford it found 2,600 Tier 1 sites with nonzero impact, up to "
+    "$2.5 billion in lost revenue, 1,500 of them not prioritized before, and over 400 monitored sites with "
+    "insignificant exposure [2, pp. 19&#8211;20]."))
 
 S.append(P("2. Mathematical formulation", h2))
 S.append(P(
@@ -170,22 +172,54 @@ S.append(P(
     "integer variables. The authors also give a lexicographic procedure that returns a Pareto-efficient "
     "allocation when the TTR is only known to lie in a ranked finite set [2, App. A]."))
 
-S.append(P("3. Interpretation of reported results", h2))
+S.append(P("3. Our illustrative instance", h2))
 S.append(P(
-    "Of 4,534 sites analysed, 2,773 had zero impact and 408 very high impact [2, Fig. 2]. The model found "
-    "2,600 Tier 1 sites with nonzero vehicle-volume impact, up to $2.5 billion in lost revenue, including "
-    "1,500 sites that the legacy process had not prioritized; over 400 monitored sites had insignificant "
-    "exposure. It also flagged a low-cost sensor with high vehicle exposure [2, pp. 19&#8211;21]. Impact "
-    "was not correlated with spend [2, Fig. 3]. The figures are masked company data, not an independent audit."))
+    "One plant with capacity 80 vehicles/week remains for a TTR of 2 weeks. Sedan and SUV demands are 70 "
+    "and 60 per week, inventories 20 and 10, and losses $4k and $6k per unit (our numbers, not Ford data). "
+    "The ST LP is min 4<i>l<sub>S</sub></i> + 6<i>l<sub>U</sub></i> s.t. <i>y<sub>S</sub></i> + "
+    "<i>l<sub>S</sub></i> &#8805; 120, <i>y<sub>U</sub></i> + <i>l<sub>U</sub></i> &#8805; 110, "
+    "<i>y<sub>S</sub></i> + <i>y<sub>U</sub></i> &#8804; 160, <i>y</i>, <i>l</i> &#8805; 0. HiGHS gives "
+    "<i>y<sub>U</sub></i> = 110, <i>y<sub>S</sub></i> = 50, <i>l<sub>S</sub></i> = 70, <i>l<sub>U</sub></i> = 0 "
+    "and a loss of $280k: scarce capacity protects the higher-margin SUV first. The TTS LP gives "
+    "<i>t</i>* = 0.6 weeks (130<i>t</i> &#8722; 30 &#8804; 80<i>t</i>), so TTR = 2 &gt; TTS = 0.6 and mitigation is needed."))
 
-S.append(P("4. Strengths and limitations (our view)", h2))
+S.append(P("4. Duality and optimality (our analysis)", h2))
+S.append(P(
+    "<b>Existence.</b> ST-TTR is always feasible (<i>y</i> = 0, <i>l<sub>j</sub></i> = max(0, "
+    "<i>d<sub>j</sub>t</i> &#8722; <i>s<sub>j</sub></i>)) and bounded below by 0 since <i>f</i>, <i>l</i> "
+    "&#8805; 0, so an optimal vertex exists in every scenario; the lost-demand variable acts as an elastic "
+    "slack. <b>Lagrangian dual.</b> With multipliers <i>&#960;<sub>j</sub></i> &#8805; 0 (demand) and "
+    "<i>&#956;<sub>i</sub></i> &#8805; 0 (capacity), the Lagrangian is linear in <i>y</i> and <i>l</i> with "
+    "coefficients <i>f<sub>j</sub></i> &#8722; <i>&#960;<sub>j</sub></i> and <i>&#956;<sub>i</sub></i> "
+    "&#8722; <i>&#960;<sub>j</sub></i>; its infimum over <i>y</i>, <i>l</i> &#8805; 0 is finite only if both "
+    "are nonnegative, which gives the dual:"))
+S.append(lp_box("Dual of ST-TTR", [
+    ("maximize", r"\sum_{j\in V} \pi_j\,(d_j t - s_j) \;-\; \sum_{i\in A} \mu_i\, c_i t", ""),
+    ("subject to", r"\pi_j \leq f_j,\qquad \pi_j \leq \mu_i", r"\forall j\in V,\ \ \forall (i,j)\in F"),
+    ("", r"\pi,\; \mu \geq 0", ""),
+]))
+S.append(Spacer(1, 3))
+S.append(P(
+    "A unit of unmet demand is never worth more than its margin, and a plant's capacity is worth at least as "
+    "much as any product it can make. In our instance <i>&#960;<sub>S</sub></i> = <i>&#960;<sub>U</sub></i> = "
+    "<i>&#956;</i> = 4 satisfies the KKT conditions: <i>l<sub>S</sub></i> &gt; 0 forces <i>&#960;<sub>S</sub></i> "
+    "= <i>f<sub>S</sub></i>, <i>y</i> &gt; 0 forces <i>&#960;</i> = <i>&#956;</i>, and <i>l<sub>U</sub></i> = 0 "
+    "has reduced cost 6 &#8722; 4 = 2 &gt; 0. The dual value 4&#183;120 + 4&#183;110 &#8722; 4&#183;160 = 280 "
+    "equals the primal value (strong duality). Capacity is worth $4k per vehicle while total capacity lies in "
+    "[110, 230], $6k below 110 and 0 above 230. <b>Parametric view.</b> <i>t</i> enters only the right-hand side, "
+    "linearly, so the optimal loss <i>z</i>(<i>t</i>) is convex and piecewise linear in <i>t</i>; here "
+    "<i>z</i>(<i>t</i>) = max(0, 200<i>t</i> &#8722; 120). TTS is exactly the breakpoint where <i>z</i> leaves 0, "
+    "which is why one TTS LP replaces a search over <i>t</i>. <b>Relaxation.</b> Vehicle counts are integers, so "
+    "the LP is the continuous relaxation of an integer model and its loss is a lower bound on that model; with "
+    "thousands of vehicles the rounding gap is negligible."))
+
+S.append(P("5. Strengths and limitations (our view)", h2))
 S.append(P(
     "<b>Strengths.</b> The model avoids the weakest input, the probability of rare events, and asks a "
     "question that data can answer. It is prescriptive: the optimal <i>y</i> and <i>l</i> form a contingency "
     "plan, not only a score. The LPs are transparent (objective plus two constraint families in ST), easy to "
     "explain to procurement staff, and scale to the full network. TTS turns an uncertain parameter into "
-    "an output that tells managers where TTR accuracy matters. Dual values come for free and price scarce "
-    "capacity or inventory; the paper does not report them, so this is our addition."))
+    "an output that tells managers where TTR accuracy matters."))
 S.append(P(
     "<b>Limitations.</b> (i) <i>No time dimension:</i> quantities are cumulative over <i>t</i>, so the model "
     "assumes that production late in the window can serve demand early in it, and lead times are ignored "
@@ -193,34 +227,21 @@ S.append(P(
     "on all live edges is instant, and Ford is assumed to react optimally; the PI is therefore a lower "
     "bound on the real loss. (iii) <i>Deterministic scenarios:</i> one known TTR per node and single-node "
     "removal; correlated disruptions (a regional flood) must be listed by hand, and the Pareto procedure "
-    "covers only a finite TTR set. (iv) <i>Linear loss:</i> each lost unit costs <i>f<sub>j</sub></i>; lost market "
-    "share or contract penalties are excluded (the authors mention a convex extension). (v) <i>Data:</i> "
+    "covers only a finite TTR set. (iv) <i>Linear loss:</i> lost market share or penalties are excluded."
+    " (v) <i>Data:</i> "
     "results rely on BOM, routing, inventory and supplier-reported TTR data, which are weakest exactly at "
     "lower tiers. (vi) In TTS, a node whose loss is fully covered by spare capacity gives an unbounded LP, "
     "so an upper limit on <i>t</i> is needed in practice; this point is ours."))
 
-S.append(P("5. Our illustrative instance", h2))
-S.append(P(
-    "One plant with capacity 80 vehicles/week remains for a TTR of 2 weeks. Sedan and SUV demands are 70 "
-    "and 60 per week, inventories 20 and 10, and losses $4k and $6k per unit (our numbers, not Ford data). "
-    "The ST LP is min 4<i>l<sub>S</sub></i> + 6<i>l<sub>U</sub></i> s.t. <i>y<sub>S</sub></i> + "
-    "<i>l<sub>S</sub></i> &#8805; 120, <i>y<sub>U</sub></i> + <i>l<sub>U</sub></i> &#8805; 110, "
-    "<i>y<sub>S</sub></i> + <i>y<sub>U</sub></i> &#8804; 160. HiGHS gives <i>y<sub>U</sub></i> = 110, "
-    "<i>y<sub>S</sub></i> = 50, <i>l<sub>S</sub></i> = 70 and a loss of $280k: scarce capacity protects the "
-    "SUV first. The capacity dual is $4k per vehicle while the total over the window is between 110 and "
-    "230; below 110 it rises to $6k, and above 230 it is zero. The TTS LP gives <i>t</i>* = 0.6 weeks "
-    "(130<i>t</i> &#8722; 30 &#8804; 80<i>t</i>), so TTR = 2 &gt; TTS = 0.6 and mitigation is needed."))
-
 S.append(P("6. Practical solvability and conclusion", h2))
 S.append(P(
-    "Each scenario is one sparse LP, solvable in polynomial time by interior-point methods and in practice "
-    "quickly by simplex. Size grows linearly with nodes and BOM edges, and a full study solves one LP per "
-    "node (about 4,500 for the Tier 1 sites). Consecutive scenarios differ only in which <i>u<sub>j</sub></i> "
+    "Each scenario is one sparse LP, solvable in polynomial time by interior-point (barrier) methods. Size grows "
+    "linearly with nodes and BOM edges, and a full study solves one LP per node (about 4,500 Tier 1 sites). Consecutive scenarios differ only in which <i>u<sub>j</sub></i> "
     "are fixed to zero, so dual simplex can warm-start from the previous basis; this is our suggestion. "
     "Ford integrated the models into a decision support system (SQL Server, a Java graph ETL, a Java&#8211;CPLEX "
     "risk model and Tableau) and its specialists reran them regularly as inventory changed; the authors "
     "credit this frequency to the tractability of the LPs [2, pp. 16&#8211;18]. The paper reports no solve "
-    "times, so we cannot quote them. We judge the model practically solvable and already proven in use; "
+    "times. We judge the model practically solvable and already proven in use; "
     "its accuracy, not its solvability, is limited by data quality and by assumptions (i)&#8211;(iii)."))
 
 S.append(P("References", h2))
@@ -229,11 +250,9 @@ S.append(P(
     "&amp; Zhang, D. (2015). Identifying risks and mitigating disruptions in the automotive supply chain. "
     "<i>Interfaces</i>, 45(5), 375&#8211;390. doi:10.1287/inte.2015.0804.", small))
 S.append(P(
-    "[2] Author's final manuscript of [1], MIT Open Access Articles, hdl.handle.net/1721.1/101782. Page "
-    "numbers in this report refer to this version; the appendix LPs carry no equation numbers.", small))
+    "[2] Author's final manuscript of [1], hdl.handle.net/1721.1/101782; page numbers refer to this version.", small))
 S.append(P(
-    "[3] INFORMS (2014). INFORMS awards Wagner Prize to Ford Motor, researchers for identifying risks, "
-    "reducing disruption in auto supply chain. Press release, informs.org.", small))
+    "[3] INFORMS (2014). 2014 Wagner Prize press release, informs.org.", small))
 
 doc = SimpleDocTemplate(OUT, pagesize=A4, leftMargin=1.8 * cm, rightMargin=1.8 * cm,
                         topMargin=1.6 * cm, bottomMargin=1.5 * cm,
