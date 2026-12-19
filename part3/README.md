@@ -23,7 +23,7 @@ These are preliminary single-solver results, not independent optimality verifica
 
 ## Completed comparison
 
-- [Final English report (PDF)](Part_III_Minimum_Cost_Flow_Report.pdf) · [editable report](REPORT.md) — model, experiments, replay and conclusions.
+- [Final English report (Word)](Part_III_Minimum_Cost_Flow_Report.docx) · [PDF](Part_III_Minimum_Cost_Flow_Report.pdf) · [source](Part_III_Minimum_Cost_Flow_Report.md) — model, experiments, replay and conclusions, in the Part II Word format (build with `../tools/word_format/`). `REPORT.md` and `export_report.py` are the earlier version of the same content.
 - [Full replay verification](experiments/REPLAY_VERIFICATION.md) · [new replay results](experiments/replay_2026-12-19/) · [Colab notebook](experiments/replay_colab.ipynb).
 - [Reproduction and archive audit](experiments/README.md) — HiGHS and CLP, five methods, 414 runs.
 - [Runtime comparison](experiments/analysis/runtime_comparison.svg) · [presolve/tolerance sensitivity](experiments/analysis/controlled_sensitivity.svg) · [edge-weight strategy](experiments/analysis/edge_weight_strategy.svg).
