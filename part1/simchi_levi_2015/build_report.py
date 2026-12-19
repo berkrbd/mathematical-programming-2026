@@ -198,6 +198,8 @@ S.append(P("<b>Weaknesses</b>", body))
 for b in [
     "No time periods: production late in the window may serve early demand; lead times are ignored.",
     "Optimistic: free rerouting and a perfect response, so the loss is a lower bound on the real loss.",
+    "Only lost sales are priced: production, inventory holding and expediting costs are zero, so the plan "
+    "may use every unit of stock and capacity. Adding them as linear cost terms would keep it an LP (our point).",
     "One known TTR per node and one node at a time; joint disruptions must be listed by hand.",
     "Results depend on BOM and TTR data, which are weakest at lower tiers.",
     "The TTS LP is unbounded if spare capacity covers the node fully; a cap on <i>t</i> is needed (our point).",
