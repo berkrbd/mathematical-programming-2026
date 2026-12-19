@@ -2,7 +2,7 @@
 
 **IE415 / IE515 Mathematical Programming — Fall 2026**  
 **Resul & Eray — course project**  
-Experiment archive: 14 December 2026; analysis: 19 December 2026.
+Experiment archive: 14 December 2026; analysis and full independent-environment replay: 19 December 2026.
 
 ## 1. Formulation and experimental purpose
 
@@ -105,12 +105,41 @@ Devex needs the fewest iterations on all three instances. It also has the lowest
 
 **CLP scaling.** All four scaling modes produce identical objectives and iteration counts per instance. Road DC median times for modes 0, 1, 2 and 3 are 0.426, 0.431, 0.551 and 0.438 seconds, respectively. Scaling can modify the numerical representation of constraints and variables to improve conditioning ([CLP user guide](https://www.coin-or.org/Clp/userguide/clpuserguide.html)); here, network coefficients are already simple ±1 values, so the lack of a large solution-quality effect is unsurprising, while cost and capacity magnitudes may still matter. Mode 2 is slower in this sample; without additional repeated controlled measurements we do not attribute the difference solely to scaling.
 
-## 6. Conclusion and limitations
+## 6. Reproduction in a second environment
+
+The entire 414-run design was executed again on 19 December in a Google Colab Linux CPU runtime using the consolidated reproduction runner and the three supplied LEMON inputs. The new archive records Python 3.13.18, NumPy 2.4.6, SciPy 1.17.0, and CLP 1.17.9. The two result archives are kept separate; the second environment is a reproducibility check, not an additional set of timing replicates to pool with the first.
+
+| Suite | Original optimal | Replay optimal | Status agreements | Max absolute objective difference |
+|---|---:|---:|---:|---:|
+| Baseline | 18/18 | 18/18 | 18/18 | 0 |
+| Controlled | 180/180 | 180/180 | 180/180 | 1.49 × 10⁻⁸ |
+| Specific | 207/216 | 207/216 | 216/216 | 0 |
+| **Total** | **405/414** | **405/414** | **414/414** | **1.49 × 10⁻⁸** |
+
+All configuration keys and repeats matched. Each of the 405 successful replay records passed the same objective and feasibility audit; the nine crossover-off status-4 outcomes occurred in exactly the same configurations. The worst recorded balance and bound residuals in the replay were 1.548 × 10⁻⁸ and 4.906 × 10⁻⁸. Among optimal-status pairs, reported iteration counts matched in 404/405; the single exception was Road DC, HiGHS dual simplex with Dantzig pricing, repetition 2 (12,754 versus 14,155 iterations). Recorded crossover counts matched numerically in all comparable successful pairs. This is strong evidence of reproducibility of the numerical conclusions, while not proving identical internal paths or identical flow vectors.
+
+The following are median wall times (seconds) for the replay reference configuration (presolve on, tolerance 10⁻⁷).
+
+| Algorithm | Grid | Grid SR | Road DC |
+|---|---:|---:|---:|
+| HiGHS dual simplex | 0.0209 | 0.0394 | 1.1621 |
+| HiGHS IPM | 0.0317 | 0.0574 | 1.7633 |
+| CLP dual simplex | **0.0053** | **0.0078** | **0.5692** |
+| CLP primal simplex | 0.0118 | 0.0364 | 0.9977 |
+| CLP barrier | 0.0236 | 0.0790 | 1.9867 |
+
+CLP dual simplex again has the lowest reference-setting median on all three instances. The median paired replay/original time ratios across jointly optimal trials are 1.49, 1.25 and 1.42 for baseline, controlled and specific, respectively; these ratios reflect different execution environments and are not solver speedups.
+
+Presolve-off effects on the two small grids remain favorable for both dual-simplex engines. Road DC CLP dual remains slower without presolve (replay ratio 1.32), but the HiGHS dual ratio changes from 1.08 in the original run to 0.91 in the replay; therefore the direction of this modest timing effect is not reproducible. Pricing rankings also change: Devex has the fewest pivots, but the lowest median times in the replay belong to steepest edge on Grid, steepest-devex on Grid SR (nearly tied with steepest), and Devex on Road DC. We retain the original tables as historical observations and avoid a universal timing ranking of pricing rules.
+
+See [replay verification](experiments/REPLAY_VERIFICATION.md) and the separate replay archive for paired comparison results and the runtime metadata.
+
+## 7. Conclusion and limitations
 
 Both independent engines solve all three required continuous LPs at the reference settings, and all 180 controlled runs return optimal status with small feasibility residuals. For these instances, CLP dual simplex is the most promising starting configuration under the archived conditions; presolve should be tested rather than assumed beneficial. HiGHS dual simplex offers a robust alternative, especially with Devex or steepest-edge pricing in this sample. The crossover-off failure is the strongest observed sensitivity.
 
 There are only three related benchmark instances and three timing replicates. Hardware model, complete native versions and thread counts were not fully recorded; SciPy 1.17.0 was reported in the historical notes. Timing boundaries differ between wrappers, and the experiment archive was transcribed from uploaded tabular outputs. Therefore we avoid generalizing solver rankings, making significance claims, or treating iteration count as a common cost metric.
 
-All archived configuration counts and reported numerical fields were independently re-aggregated on 19 December using `experiments/analyze.py`. The three supplied LEMON files were checked independently using `experiments/verify_inputs.py`, but they are not included per course requirements. The consolidated HiGHS/CLP solver rerun was not executed in this Windows environment because SciPy and the CLP shared library were unavailable (the SciPy installation attempt did not find a distribution). The verifier certifies the reference objectives, not the historical timing measurements or individual archived flow vectors. Original solver flow vectors and native failure messages remain unavailable. A full rerun on the group's configured machine remains the final reproducibility check; see [experiment instructions](experiments/README.md). Gurobi is an optional adapter only and no Gurobi results are reported.
+All archived configuration counts and reported numerical fields were independently re-aggregated on 19 December using `experiments/analyze.py`. The three supplied LEMON files were checked independently using `experiments/verify_inputs.py`, but they are not included per course requirements. The consolidated HiGHS/CLP replay completed successfully in a second Linux runtime; `experiments/compare_replays.py` validates and compares both archives. The verifier certifies the reference objectives, and the replay corroborates the numerical experiment results, not identical wall time. Original solver flow vectors and native failure messages remain unavailable. The cause of the crossover-off status-4 outcome remains unresolved. See [experiment instructions](experiments/README.md) for reproduction. Gurobi is an optional adapter only and no Gurobi results are reported.
 
 **Reference:** Huangfu, Q., & Hall, J. A. J. (2018). Parallelizing the dual revised simplex method. *Mathematical Programming Computation, 10*, 119–142. https://doi.org/10.1007/s12532-017-0130-5. Additional software and benchmark references are linked where used.

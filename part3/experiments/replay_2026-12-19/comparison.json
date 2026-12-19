@@ -1,0 +1,68 @@
+{
+  "baseline": {
+    "records": 18,
+    "old_status_counts": {
+      "0": 18
+    },
+    "new_status_counts": {
+      "0": 18
+    },
+    "status_agreement": 18,
+    "joint_optimal": 18,
+    "max_objective_difference": 0.0,
+    "new_max_balance_error": 0.0,
+    "new_max_bound_error": 0.0,
+    "iteration_differences": [],
+    "crossover_iteration_differences": [],
+    "median_paired_wall_time_ratio_new_over_old": 1.4948508198689738
+  },
+  "controlled": {
+    "records": 180,
+    "old_status_counts": {
+      "0": 180
+    },
+    "new_status_counts": {
+      "0": 180
+    },
+    "status_agreement": 180,
+    "joint_optimal": 180,
+    "max_objective_difference": 1.4901161193847656e-08,
+    "new_max_balance_error": 1.5483635706914356e-08,
+    "new_max_bound_error": 4.906016098109082e-08,
+    "iteration_differences": [],
+    "crossover_iteration_differences": [],
+    "median_paired_wall_time_ratio_new_over_old": 1.2498467369239183
+  },
+  "specific": {
+    "records": 216,
+    "old_status_counts": {
+      "0": 207,
+      "4": 9
+    },
+    "new_status_counts": {
+      "0": 207,
+      "4": 9
+    },
+    "status_agreement": 216,
+    "joint_optimal": 207,
+    "max_objective_difference": 0.0,
+    "new_max_balance_error": 0.0,
+    "new_max_bound_error": 0.0,
+    "iteration_differences": [
+      {
+        "key": [
+          "road_flow_01_DC_a",
+          "HiGHS",
+          "highs-ds",
+          "2",
+          "simplex_dual_edge_weight_strategy",
+          "dantzig"
+        ],
+        "old": 12754.0,
+        "new": 14155.0
+      }
+    ],
+    "crossover_iteration_differences": [],
+    "median_paired_wall_time_ratio_new_over_old": 1.415737154775458
+  }
+}

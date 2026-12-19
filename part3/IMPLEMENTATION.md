@@ -45,7 +45,8 @@ The runner writes CSV columns for instance size, solver, algorithm, presolve, to
 - [x] Independent solver CLP and comparisons across five algorithms, presolve, tolerances, scaling, pricing and crossover archived
 - [x] Archive audit, plots and English report (see [REPORT.md](REPORT.md))
 - [x] Independently verify supplied LEMON inputs and exact objectives ([record](experiments/INPUT_VERIFICATION.md))
-- [ ] Rerun consolidated HiGHS/CLP suite on original local LEMON files (solver dependencies unavailable in the analysis environment)
+- [x] Rerun the full 414-run HiGHS/CLP suite in Colab and compare with original results ([verification](experiments/REPLAY_VERIFICATION.md))
+- [x] [Final report PDF](Part_III_Minimum_Cost_Flow_Report.pdf)
 - [ ] Team review and final presentation/demo
 
 References: IE415 Fall 2026 project_2026.pdf Part III, LEMON data webpage, DIMACS min-cost-flow format, SciPy linprog documentation, Gurobi Python reference.

@@ -1,0 +1,10 @@
+{
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "numpy": "2.4.6",
+  "scipy": "1.17.0",
+  "matplotlib": "3.10.0",
+  "clp_library": "libClp.so.1",
+  "clp_packages": "coinor-libclp-dev:amd64\t1.17.9+ds-1",
+  "commit": "10357dbb625aff3dce64b8f6302ed42ea5a64e36"
+}

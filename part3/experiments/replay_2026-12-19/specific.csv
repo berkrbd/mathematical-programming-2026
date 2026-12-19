@@ -1,0 +1,217 @@
+instance,solver,method,parameter,value,repeat,status,objective,balance_error,bound_error,iterations,crossover_iterations,wall_seconds,warnings
+gridgen_8_08a,HiGHS,highs-ds,primal_feasibility_tolerance,1e-05,1,0,141446956.0,0.0,0,310,0,0.02156676399999924,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,primal_feasibility_tolerance,1e-05,2,0,141446956.0,0.0,0,310,0,0.019722999000009622,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,primal_feasibility_tolerance,1e-05,3,0,141446956.0,0.0,0,310,0,0.01960754399999587,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,primal_feasibility_tolerance,1e-09,1,0,141446956.0,0.0,0,310,0,0.01933732500003771,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,primal_feasibility_tolerance,1e-09,2,0,141446956.0,0.0,0,310,0,0.019813174999967487,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,primal_feasibility_tolerance,1e-09,3,0,141446956.0,0.0,0,310,0,0.021293232999937572,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,dual_feasibility_tolerance,1e-05,1,0,141446956.0,0.0,0,310,0,0.019582035000098585,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,dual_feasibility_tolerance,1e-05,2,0,141446956.0,0.0,0,310,0,0.02903441399996609,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,dual_feasibility_tolerance,1e-05,3,0,141446956.0,0.0,0,310,0,0.027473330000020724,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,dual_feasibility_tolerance,1e-09,1,0,141446956.0,0.0,0,310,0,0.02077110100003665,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,dual_feasibility_tolerance,1e-09,2,0,141446956.0,0.0,0,310,0,0.01969369400001142,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,dual_feasibility_tolerance,1e-09,3,0,141446956.0,0.0,0,310,0,0.02101681199997074,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ipm,primal_feasibility_tolerance,1e-05,1,0,141446956.0,0.0,0,15,12,0.03316642300001149,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ipm,primal_feasibility_tolerance,1e-05,2,0,141446956.0,0.0,0,15,12,0.030846988999996938,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ipm,primal_feasibility_tolerance,1e-05,3,0,141446956.0,0.0,0,15,12,0.030696003000002747,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ipm,primal_feasibility_tolerance,1e-09,1,0,141446956.0,0.0,0,15,12,0.03074923700000909,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ipm,primal_feasibility_tolerance,1e-09,2,0,141446956.0,0.0,0,15,12,0.031266884999922695,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ipm,primal_feasibility_tolerance,1e-09,3,0,141446956.0,0.0,0,15,12,0.031769226000051276,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ipm,dual_feasibility_tolerance,1e-05,1,0,141446956.0,0.0,0,15,12,0.03322645499997634,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ipm,dual_feasibility_tolerance,1e-05,2,0,141446956.0,0.0,0,15,12,0.03125331500007178,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ipm,dual_feasibility_tolerance,1e-05,3,0,141446956.0,0.0,0,15,12,0.03237548300000981,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ipm,dual_feasibility_tolerance,1e-09,1,0,141446956.0,0.0,0,15,12,0.03204779999998664,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ipm,dual_feasibility_tolerance,1e-09,2,0,141446956.0,0.0,0,15,12,0.030552784000065003,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ipm,dual_feasibility_tolerance,1e-09,3,0,141446956.0,0.0,0,15,12,0.030621365000001788,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ipm,ipm_optimality_tolerance,1e-05,1,0,141446956.0,0.0,0,15,12,0.030697440000039933,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ipm,ipm_optimality_tolerance,1e-05,2,0,141446956.0,0.0,0,15,12,0.030359255999997004,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ipm,ipm_optimality_tolerance,1e-05,3,0,141446956.0,0.0,0,15,12,0.030641756000022724,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ipm,ipm_optimality_tolerance,1e-09,1,0,141446956.0,0.0,0,15,12,0.03142958700004783,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ipm,ipm_optimality_tolerance,1e-09,2,0,141446956.0,0.0,0,15,12,0.03122279299998354,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ipm,ipm_optimality_tolerance,1e-09,3,0,141446956.0,0.0,0,15,12,0.03033354000001509,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,dantzig,1,0,141446956.0,0.0,0,330,0,0.022443392000013773,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,dantzig,2,0,141446956.0,0.0,0,330,0,0.02391028500005632,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,dantzig,3,0,141446956.0,0.0,0,330,0,0.02211522300001434,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,devex,1,0,141446956.0,0.0,0,302,0,0.025975030000040533,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,devex,2,0,141446956.0,0.0,0,302,0,0.02281582700004492,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,devex,3,0,141446956.0,0.0,0,302,0,0.019437647000017932,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,steepest,1,0,141446956.0,0.0,0,310,0,0.019920715000012024,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,steepest,2,0,141446956.0,0.0,0,310,0,0.019805990999998357,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,steepest,3,0,141446956.0,0.0,0,310,0,0.02029635999997481,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,steepest-devex,1,0,141446956.0,0.0,0,310,0,0.020079249999980675,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,steepest-devex,2,0,141446956.0,0.0,0,310,0,0.02018127300004835,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,steepest-devex,3,0,141446956.0,0.0,0,310,0,0.02035037200005263,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_8_08a,HiGHS,highs-ipm,run_crossover,on,1,0,141446956.0,0.0,0,15,12,0.03249709800002165,"Unrecognized options detected: {'threads': 1, 'run_crossover': 'on'}. These will be passed to HiGHS verbatim."
+gridgen_8_08a,HiGHS,highs-ipm,run_crossover,on,2,0,141446956.0,0.0,0,15,12,0.03070680899998024,"Unrecognized options detected: {'threads': 1, 'run_crossover': 'on'}. These will be passed to HiGHS verbatim."
+gridgen_8_08a,HiGHS,highs-ipm,run_crossover,on,3,0,141446956.0,0.0,0,15,12,0.03309530999990784,"Unrecognized options detected: {'threads': 1, 'run_crossover': 'on'}. These will be passed to HiGHS verbatim."
+gridgen_8_08a,HiGHS,highs-ipm,run_crossover,off,1,4,,,,14,0,0.0394620260000238,"Unrecognized options detected: {'threads': 1, 'run_crossover': 'off'}. These will be passed to HiGHS verbatim."
+gridgen_8_08a,HiGHS,highs-ipm,run_crossover,off,2,4,,,,14,0,0.024878133000015623,"Unrecognized options detected: {'threads': 1, 'run_crossover': 'off'}. These will be passed to HiGHS verbatim."
+gridgen_8_08a,HiGHS,highs-ipm,run_crossover,off,3,4,,,,14,0,0.025040171000000555,"Unrecognized options detected: {'threads': 1, 'run_crossover': 'off'}. These will be passed to HiGHS verbatim."
+gridgen_8_08a,CLP,dual,primal_tol,1e-05,1,0,141446956.0,0.0,0,271,,0.0054295499999170715,
+gridgen_8_08a,CLP,dual,primal_tol,1e-05,2,0,141446956.0,0.0,0,271,,0.004932870999937222,
+gridgen_8_08a,CLP,dual,primal_tol,1e-05,3,0,141446956.0,0.0,0,271,,0.004769084000031398,
+gridgen_8_08a,CLP,dual,primal_tol,1e-09,1,0,141446956.0,0.0,0,271,,0.004805434999980207,
+gridgen_8_08a,CLP,dual,primal_tol,1e-09,2,0,141446956.0,0.0,0,271,,0.004723795000018072,
+gridgen_8_08a,CLP,dual,primal_tol,1e-09,3,0,141446956.0,0.0,0,271,,0.005056227999943985,
+gridgen_8_08a,CLP,dual,dual_tol,1e-05,1,0,141446956.0,0.0,0,271,,0.005216253000071447,
+gridgen_8_08a,CLP,dual,dual_tol,1e-05,2,0,141446956.0,0.0,0,271,,0.005446613999993133,
+gridgen_8_08a,CLP,dual,dual_tol,1e-05,3,0,141446956.0,0.0,0,271,,0.004962633999980426,
+gridgen_8_08a,CLP,dual,dual_tol,1e-09,1,0,141446956.0,0.0,0,271,,0.004898349999962193,
+gridgen_8_08a,CLP,dual,dual_tol,1e-09,2,0,141446956.0,0.0,0,271,,0.004988273000094523,
+gridgen_8_08a,CLP,dual,dual_tol,1e-09,3,0,141446956.0,0.0,0,271,,0.004998632000024372,
+gridgen_8_08a,CLP,dual,scaling,0,1,0,141446956.0,0.0,0,271,,0.004872022000085963,
+gridgen_8_08a,CLP,dual,scaling,0,2,0,141446956.0,0.0,0,271,,0.00490624500002923,
+gridgen_8_08a,CLP,dual,scaling,0,3,0,141446956.0,0.0,0,271,,0.004898916000001918,
+gridgen_8_08a,CLP,dual,scaling,1,1,0,141446956.0,0.0,0,271,,0.004903659999968113,
+gridgen_8_08a,CLP,dual,scaling,1,2,0,141446956.0,0.0,0,271,,0.005121217999999317,
+gridgen_8_08a,CLP,dual,scaling,1,3,0,141446956.0,0.0,0,271,,0.004748721000055411,
+gridgen_8_08a,CLP,dual,scaling,2,1,0,141446956.0,0.0,0,271,,0.0047216550000257484,
+gridgen_8_08a,CLP,dual,scaling,2,2,0,141446956.0,0.0,0,271,,0.0047534880000057456,
+gridgen_8_08a,CLP,dual,scaling,2,3,0,141446956.0,0.0,0,271,,0.004898861000015131,
+gridgen_8_08a,CLP,dual,scaling,3,1,0,141446956.0,0.0,0,271,,0.004791855000007672,
+gridgen_8_08a,CLP,dual,scaling,3,2,0,141446956.0,0.0,0,271,,0.00514431900001,
+gridgen_8_08a,CLP,dual,scaling,3,3,0,141446956.0,0.0,0,271,,0.004827239000064765,
+gridgen_sr_08a,HiGHS,highs-ds,primal_feasibility_tolerance,1e-05,1,0,70160974.0,0.0,0,341,0,0.040468309999937446,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,primal_feasibility_tolerance,1e-05,2,0,70160974.0,0.0,0,341,0,0.03912715000001299,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,primal_feasibility_tolerance,1e-05,3,0,70160974.0,0.0,0,341,0,0.03758299100002205,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,primal_feasibility_tolerance,1e-09,1,0,70160974.0,0.0,0,341,0,0.03891674199996942,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,primal_feasibility_tolerance,1e-09,2,0,70160974.0,0.0,0,341,0,0.039214709000020775,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,primal_feasibility_tolerance,1e-09,3,0,70160974.0,0.0,0,341,0,0.039851669999961814,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,dual_feasibility_tolerance,1e-05,1,0,70160974.0,0.0,0,341,0,0.03839425300009225,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,dual_feasibility_tolerance,1e-05,2,0,70160974.0,0.0,0,341,0,0.038743042999954014,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,dual_feasibility_tolerance,1e-05,3,0,70160974.0,0.0,0,341,0,0.03992128099991987,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,dual_feasibility_tolerance,1e-09,1,0,70160974.0,0.0,0,341,0,0.04261516999997639,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,dual_feasibility_tolerance,1e-09,2,0,70160974.0,0.0,0,341,0,0.03998527499993543,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,dual_feasibility_tolerance,1e-09,3,0,70160974.0,0.0,0,341,0,0.037946185999999216,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ipm,primal_feasibility_tolerance,1e-05,1,0,70160974.0,0.0,0,16,25,0.05634971400002087,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ipm,primal_feasibility_tolerance,1e-05,2,0,70160974.0,0.0,0,16,25,0.05925213900002291,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ipm,primal_feasibility_tolerance,1e-05,3,0,70160974.0,0.0,0,16,25,0.056699937000075806,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ipm,primal_feasibility_tolerance,1e-09,1,0,70160974.0,0.0,0,16,25,0.06417350200001692,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ipm,primal_feasibility_tolerance,1e-09,2,0,70160974.0,0.0,0,16,25,0.06957126299994343,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ipm,primal_feasibility_tolerance,1e-09,3,0,70160974.0,0.0,0,16,25,0.05711959600000682,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ipm,dual_feasibility_tolerance,1e-05,1,0,70160974.0,0.0,0,16,25,0.06025414599992018,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ipm,dual_feasibility_tolerance,1e-05,2,0,70160974.0,0.0,0,16,25,0.05663489900007335,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ipm,dual_feasibility_tolerance,1e-05,3,0,70160974.0,0.0,0,16,25,0.056914460000029976,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ipm,dual_feasibility_tolerance,1e-09,1,0,70160974.0,0.0,0,16,25,0.05628416799993374,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ipm,dual_feasibility_tolerance,1e-09,2,0,70160974.0,0.0,0,16,25,0.05829416400001719,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ipm,dual_feasibility_tolerance,1e-09,3,0,70160974.0,0.0,0,16,25,0.058051623999972435,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ipm,ipm_optimality_tolerance,1e-05,1,0,70160974.0,0.0,0,16,25,0.05930377200002113,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ipm,ipm_optimality_tolerance,1e-05,2,0,70160974.0,0.0,0,16,25,0.0587905720000208,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ipm,ipm_optimality_tolerance,1e-05,3,0,70160974.0,0.0,0,16,25,0.05968968699994548,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ipm,ipm_optimality_tolerance,1e-09,1,0,70160974.0,0.0,0,16,25,0.060656182000002445,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ipm,ipm_optimality_tolerance,1e-09,2,0,70160974.0,0.0,0,16,25,0.05589637700006733,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ipm,ipm_optimality_tolerance,1e-09,3,0,70160974.0,0.0,0,16,25,0.055699269999990975,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,dantzig,1,0,70160974.0,0.0,0,380,0,0.04617199099993741,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,dantzig,2,0,70160974.0,0.0,0,380,0,0.0439853809999704,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,dantzig,3,0,70160974.0,0.0,0,380,0,0.04338542400000733,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,devex,1,0,70160974.0,0.0,0,327,0,0.037790827999970134,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,devex,2,0,70160974.0,0.0,0,327,0,0.0526992259999588,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,devex,3,0,70160974.0,0.0,0,327,0,0.03917924400002448,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,steepest,1,0,70160974.0,0.0,0,341,0,0.03861799300000257,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,steepest,2,0,70160974.0,0.0,0,341,0,0.039173097999992024,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,steepest,3,0,70160974.0,0.0,0,341,0,0.03908936300001642,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,steepest-devex,1,0,70160974.0,0.0,0,341,0,0.0389438769999515,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,steepest-devex,2,0,70160974.0,0.0,0,341,0,0.039067895000016506,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,steepest-devex,3,0,70160974.0,0.0,0,341,0,0.03969966099998601,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+gridgen_sr_08a,HiGHS,highs-ipm,run_crossover,on,1,0,70160974.0,0.0,0,16,25,0.056546394999941185,"Unrecognized options detected: {'threads': 1, 'run_crossover': 'on'}. These will be passed to HiGHS verbatim."
+gridgen_sr_08a,HiGHS,highs-ipm,run_crossover,on,2,0,70160974.0,0.0,0,16,25,0.05709512700002506,"Unrecognized options detected: {'threads': 1, 'run_crossover': 'on'}. These will be passed to HiGHS verbatim."
+gridgen_sr_08a,HiGHS,highs-ipm,run_crossover,on,3,0,70160974.0,0.0,0,16,25,0.06008279900004254,"Unrecognized options detected: {'threads': 1, 'run_crossover': 'on'}. These will be passed to HiGHS verbatim."
+gridgen_sr_08a,HiGHS,highs-ipm,run_crossover,off,1,4,,,,16,0,0.04697184799999832,"Unrecognized options detected: {'threads': 1, 'run_crossover': 'off'}. These will be passed to HiGHS verbatim."
+gridgen_sr_08a,HiGHS,highs-ipm,run_crossover,off,2,4,,,,16,0,0.04685139599996546,"Unrecognized options detected: {'threads': 1, 'run_crossover': 'off'}. These will be passed to HiGHS verbatim."
+gridgen_sr_08a,HiGHS,highs-ipm,run_crossover,off,3,4,,,,16,0,0.05057840100005251,"Unrecognized options detected: {'threads': 1, 'run_crossover': 'off'}. These will be passed to HiGHS verbatim."
+gridgen_sr_08a,CLP,dual,primal_tol,1e-05,1,0,70160974.0,0.0,0,237,,0.00815452799997729,
+gridgen_sr_08a,CLP,dual,primal_tol,1e-05,2,0,70160974.0,0.0,0,237,,0.007638825999947585,
+gridgen_sr_08a,CLP,dual,primal_tol,1e-05,3,0,70160974.0,0.0,0,237,,0.006958942999972351,
+gridgen_sr_08a,CLP,dual,primal_tol,1e-09,1,0,70160974.0,0.0,0,237,,0.007586102999994182,
+gridgen_sr_08a,CLP,dual,primal_tol,1e-09,2,0,70160974.0,0.0,0,237,,0.00762590099998306,
+gridgen_sr_08a,CLP,dual,primal_tol,1e-09,3,0,70160974.0,0.0,0,237,,0.007102043000031699,
+gridgen_sr_08a,CLP,dual,dual_tol,1e-05,1,0,70160974.0,0.0,0,237,,0.00710736399992129,
+gridgen_sr_08a,CLP,dual,dual_tol,1e-05,2,0,70160974.0,0.0,0,237,,0.006976288000032582,
+gridgen_sr_08a,CLP,dual,dual_tol,1e-05,3,0,70160974.0,0.0,0,237,,0.006978817000003801,
+gridgen_sr_08a,CLP,dual,dual_tol,1e-09,1,0,70160974.0,0.0,0,237,,0.007097354000052292,
+gridgen_sr_08a,CLP,dual,dual_tol,1e-09,2,0,70160974.0,0.0,0,237,,0.007275234000076125,
+gridgen_sr_08a,CLP,dual,dual_tol,1e-09,3,0,70160974.0,0.0,0,237,,0.007035495999957675,
+gridgen_sr_08a,CLP,dual,scaling,0,1,0,70160974.0,0.0,0,237,,0.007222595000030196,
+gridgen_sr_08a,CLP,dual,scaling,0,2,0,70160974.0,0.0,0,237,,0.007308771999987584,
+gridgen_sr_08a,CLP,dual,scaling,0,3,0,70160974.0,0.0,0,237,,0.0069913969999788605,
+gridgen_sr_08a,CLP,dual,scaling,1,1,0,70160974.0,0.0,0,237,,0.006956302000048709,
+gridgen_sr_08a,CLP,dual,scaling,1,2,0,70160974.0,0.0,0,237,,0.0070371130000239646,
+gridgen_sr_08a,CLP,dual,scaling,1,3,0,70160974.0,0.0,0,237,,0.007239558000037505,
+gridgen_sr_08a,CLP,dual,scaling,2,1,0,70160974.0,0.0,0,237,,0.007374550999998064,
+gridgen_sr_08a,CLP,dual,scaling,2,2,0,70160974.0,0.0,0,237,,0.006937395000022661,
+gridgen_sr_08a,CLP,dual,scaling,2,3,0,70160974.0,0.0,0,237,,0.007025256000019908,
+gridgen_sr_08a,CLP,dual,scaling,3,1,0,70160974.0,0.0,0,237,,0.006964895000010074,
+gridgen_sr_08a,CLP,dual,scaling,3,2,0,70160974.0,0.0,0,237,,0.006832165999981044,
+gridgen_sr_08a,CLP,dual,scaling,3,3,0,70160974.0,0.0,0,237,,0.0070925129999750425,
+road_flow_01_DC_a,HiGHS,highs-ds,primal_feasibility_tolerance,1e-05,1,0,96472800.0,0.0,0,11442,0,1.3285867829999916,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,primal_feasibility_tolerance,1e-05,2,0,96472800.0,0.0,0,11442,0,1.1293896949999862,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,primal_feasibility_tolerance,1e-05,3,0,96472800.0,0.0,0,11442,0,1.4152012819999982,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,primal_feasibility_tolerance,1e-09,1,0,96472800.0,0.0,0,11442,0,1.5924289820000013,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,primal_feasibility_tolerance,1e-09,2,0,96472800.0,0.0,0,11442,0,1.3668616989999691,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,primal_feasibility_tolerance,1e-09,3,0,96472800.0,0.0,0,11442,0,1.424059634999935,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,dual_feasibility_tolerance,1e-05,1,0,96472800.0,0.0,0,11442,0,1.1602706119999766,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,dual_feasibility_tolerance,1e-05,2,0,96472800.0,0.0,0,11442,0,1.0579604529999642,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,dual_feasibility_tolerance,1e-05,3,0,96472800.0,0.0,0,11442,0,1.0392055979999668,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,dual_feasibility_tolerance,1e-09,1,0,96472800.0,0.0,0,11541,0,1.0337862830000404,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,dual_feasibility_tolerance,1e-09,2,0,96472800.0,0.0,0,11541,0,1.0816927299999861,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,dual_feasibility_tolerance,1e-09,3,0,96472800.0,0.0,0,11541,0,1.0136205359999622,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ipm,primal_feasibility_tolerance,1e-05,1,0,96472800.0,0.0,0,22,2519,1.5984754739999971,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ipm,primal_feasibility_tolerance,1e-05,2,0,96472800.0,0.0,0,22,2519,2.423541352999905,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ipm,primal_feasibility_tolerance,1e-05,3,0,96472800.0,0.0,0,22,2519,2.267727604000015,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ipm,primal_feasibility_tolerance,1e-09,1,0,96472800.0,0.0,0,22,2519,1.6996584299999995,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ipm,primal_feasibility_tolerance,1e-09,2,0,96472800.0,0.0,0,22,2519,1.6671216379999123,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ipm,primal_feasibility_tolerance,1e-09,3,0,96472800.0,0.0,0,22,2519,1.6463298380000424,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ipm,dual_feasibility_tolerance,1e-05,1,0,96472800.0,0.0,0,22,2519,1.880707695999945,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ipm,dual_feasibility_tolerance,1e-05,2,0,96472800.0,0.0,0,22,2519,1.6792753989999483,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ipm,dual_feasibility_tolerance,1e-05,3,0,96472800.0,0.0,0,22,2519,1.928065361999984,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ipm,dual_feasibility_tolerance,1e-09,1,0,96472800.0,0.0,0,22,2519,2.4594091259999686,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ipm,dual_feasibility_tolerance,1e-09,2,0,96472800.0,0.0,0,22,2519,1.6558457929999122,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ipm,dual_feasibility_tolerance,1e-09,3,0,96472800.0,0.0,0,22,2519,1.6999488679999786,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ipm,ipm_optimality_tolerance,1e-05,1,0,96472800.0,0.0,0,22,2519,1.8010059110000611,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ipm,ipm_optimality_tolerance,1e-05,2,0,96472800.0,0.0,0,22,2519,1.6090367639999386,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ipm,ipm_optimality_tolerance,1e-05,3,0,96472800.0,0.0,0,22,2519,1.6735099920000494,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ipm,ipm_optimality_tolerance,1e-09,1,0,96472800.0,0.0,0,22,2519,1.6241287789999888,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ipm,ipm_optimality_tolerance,1e-09,2,0,96472800.0,0.0,0,22,2519,2.7021126719999984,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ipm,ipm_optimality_tolerance,1e-09,3,0,96472800.0,0.0,0,22,2519,2.243583036000018,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,dantzig,1,0,96472800.0,0.0,0,12754,0,2.01639900400005,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,dantzig,2,0,96472800.0,0.0,0,14155,0,2.9090141519999406,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,dantzig,3,0,96472800.0,0.0,0,12754,0,2.092186274000028,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,devex,1,0,96472800.0,0.0,0,10869,0,1.1223365970000714,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,devex,2,0,96472800.0,0.0,0,10869,0,1.099485935999951,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,devex,3,0,96472800.0,0.0,0,10869,0,1.3646961900000179,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,steepest,1,0,96472800.0,0.0,0,11442,0,1.541154086000006,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,steepest,2,0,96472800.0,0.0,0,11442,0,1.2829313290000073,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,steepest,3,0,96472800.0,0.0,0,11442,0,1.1417465949999723,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,steepest-devex,1,0,96472800.0,0.0,0,11442,0,1.1744980720000058,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,steepest-devex,2,0,96472800.0,0.0,0,11442,0,1.1161655740000924,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ds,simplex_dual_edge_weight_strategy,steepest-devex,3,0,96472800.0,0.0,0,11442,0,1.211446991999992,Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+road_flow_01_DC_a,HiGHS,highs-ipm,run_crossover,on,1,0,96472800.0,0.0,0,22,2519,1.571032311999943,"Unrecognized options detected: {'threads': 1, 'run_crossover': 'on'}. These will be passed to HiGHS verbatim."
+road_flow_01_DC_a,HiGHS,highs-ipm,run_crossover,on,2,0,96472800.0,0.0,0,22,2519,1.4389501299999665,"Unrecognized options detected: {'threads': 1, 'run_crossover': 'on'}. These will be passed to HiGHS verbatim."
+road_flow_01_DC_a,HiGHS,highs-ipm,run_crossover,on,3,0,96472800.0,0.0,0,22,2519,1.65132023700005,"Unrecognized options detected: {'threads': 1, 'run_crossover': 'on'}. These will be passed to HiGHS verbatim."
+road_flow_01_DC_a,HiGHS,highs-ipm,run_crossover,off,1,4,,,,22,0,2.264388894000035,"Unrecognized options detected: {'threads': 1, 'run_crossover': 'off'}. These will be passed to HiGHS verbatim."
+road_flow_01_DC_a,HiGHS,highs-ipm,run_crossover,off,2,4,,,,22,0,2.1106516050000437,"Unrecognized options detected: {'threads': 1, 'run_crossover': 'off'}. These will be passed to HiGHS verbatim."
+road_flow_01_DC_a,HiGHS,highs-ipm,run_crossover,off,3,4,,,,22,0,1.438973447999956,"Unrecognized options detected: {'threads': 1, 'run_crossover': 'off'}. These will be passed to HiGHS verbatim."
+road_flow_01_DC_a,CLP,dual,primal_tol,1e-05,1,0,96472800.0,0.0,0,9606,,0.5555860919999986,
+road_flow_01_DC_a,CLP,dual,primal_tol,1e-05,2,0,96472800.0,0.0,0,9606,,0.5890487169999687,
+road_flow_01_DC_a,CLP,dual,primal_tol,1e-05,3,0,96472800.0,0.0,0,9606,,0.5612724590000653,
+road_flow_01_DC_a,CLP,dual,primal_tol,1e-09,1,0,96472800.0,0.0,0,9606,,0.5828492000000551,
+road_flow_01_DC_a,CLP,dual,primal_tol,1e-09,2,0,96472800.0,0.0,0,9606,,0.5823131939999939,
+road_flow_01_DC_a,CLP,dual,primal_tol,1e-09,3,0,96472800.0,0.0,0,9606,,0.5550076529999615,
+road_flow_01_DC_a,CLP,dual,dual_tol,1e-05,1,0,96472800.0,0.0,0,9606,,0.5809416139999257,
+road_flow_01_DC_a,CLP,dual,dual_tol,1e-05,2,0,96472800.0,0.0,0,9606,,0.562048200999925,
+road_flow_01_DC_a,CLP,dual,dual_tol,1e-05,3,0,96472800.0,0.0,0,9606,,0.5978838790000509,
+road_flow_01_DC_a,CLP,dual,dual_tol,1e-09,1,0,96472800.0,0.0,0,9606,,0.5702731239999821,
+road_flow_01_DC_a,CLP,dual,dual_tol,1e-09,2,0,96472800.0,0.0,0,9606,,0.5797244860000319,
+road_flow_01_DC_a,CLP,dual,dual_tol,1e-09,3,0,96472800.0,0.0,0,9606,,0.6032743160001246,
+road_flow_01_DC_a,CLP,dual,scaling,0,1,0,96472800.0,0.0,0,9606,,0.5481549520000044,
+road_flow_01_DC_a,CLP,dual,scaling,0,2,0,96472800.0,0.0,0,9606,,0.5804630329998872,
+road_flow_01_DC_a,CLP,dual,scaling,0,3,0,96472800.0,0.0,0,9606,,0.7178281829999378,
+road_flow_01_DC_a,CLP,dual,scaling,1,1,0,96472800.0,0.0,0,9606,,0.8659009340001376,
+road_flow_01_DC_a,CLP,dual,scaling,1,2,0,96472800.0,0.0,0,9606,,0.8524611010000172,
+road_flow_01_DC_a,CLP,dual,scaling,1,3,0,96472800.0,0.0,0,9606,,0.9046378600000935,
+road_flow_01_DC_a,CLP,dual,scaling,2,1,0,96472800.0,0.0,0,9606,,0.8224831339998673,
+road_flow_01_DC_a,CLP,dual,scaling,2,2,0,96472800.0,0.0,0,9606,,0.5708424860001742,
+road_flow_01_DC_a,CLP,dual,scaling,2,3,0,96472800.0,0.0,0,9606,,0.5803948929999478,
+road_flow_01_DC_a,CLP,dual,scaling,3,1,0,96472800.0,0.0,0,9606,,0.5684340339998926,
+road_flow_01_DC_a,CLP,dual,scaling,3,2,0,96472800.0,0.0,0,9606,,0.5845276099998955,
+road_flow_01_DC_a,CLP,dual,scaling,3,3,0,96472800.0,0.0,0,9606,,0.5768836909999209,

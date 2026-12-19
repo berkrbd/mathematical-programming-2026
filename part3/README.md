@@ -23,12 +23,13 @@ These are preliminary single-solver results, not independent optimality verifica
 
 ## Completed comparison
 
-- [English report](REPORT.md) — model, experiment design, results, interpretation and limitations.
+- [Final English report (PDF)](Part_III_Minimum_Cost_Flow_Report.pdf) · [editable report](REPORT.md) — model, experiments, replay and conclusions.
+- [Full replay verification](experiments/REPLAY_VERIFICATION.md) · [new replay results](experiments/replay_2026-12-19/) · [Colab notebook](experiments/replay_colab.ipynb).
 - [Reproduction and archive audit](experiments/README.md) — HiGHS and CLP, five methods, 414 runs.
 - [Runtime comparison](experiments/analysis/runtime_comparison.svg) · [presolve/tolerance sensitivity](experiments/analysis/controlled_sensitivity.svg) · [edge-weight strategy](experiments/analysis/edge_weight_strategy.svg).
 - [Controlled summary](experiments/analysis/controlled_summary.csv) · [specific summary](experiments/analysis/specific_summary.csv).
 - [Implementation and setup](IMPLEMENTATION.md).
 
-The archived results contain 405 optimal statuses and nine HiGHS IPM crossover-off status-4 outcomes. All 405 optimal-status records pass the archive consistency and feasibility-residual checks. CLP is the second independent LP solver; Gurobi remains optional and untested. The supplied raw LEMON files were independently verified with exact optimal objectives and zero feasibility violations on 19 December ([verification record](experiments/INPUT_VERIFICATION.md)). Full HiGHS/CLP replay, final team review and demo preparation remain pending.
+The archived results contain 405 optimal statuses and nine HiGHS IPM crossover-off status-4 outcomes. All 405 optimal-status records pass the archive consistency and feasibility-residual checks. CLP is the second independent LP solver; Gurobi remains optional and untested. The supplied raw LEMON files were independently verified with exact optimal objectives and zero feasibility violations on 19 December ([verification record](experiments/INPUT_VERIFICATION.md)). A second complete 414-run replay in Colab also passed the audit, reproducing every status and all objectives within 1.49e-8 absolute difference; 404/405 optimal-status pairs share iteration counts. The timing archives remain separate. Final team review and demo practice remain.
 
 References: course project Part III; LEMON benchmark https://lemon.cs.elte.hu/trac/lemon/wiki/MinCostFlowData ; SciPy linprog documentation https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.linprog.html .
