@@ -48,6 +48,26 @@ def style(p):
     s = p.find("w:pPr/w:pStyle", ns)
     return s.get(q("val")) if s is not None else None
 
+
+ORDER = {
+ "pPr": "pStyle keepNext keepLines pageBreakBefore framePr widowControl numPr suppressLineNumbers pBdr shd tabs suppressAutoHyphens kinsoku wordWrap overflowPunct topLinePunct autoSpaceDE autoSpaceDN bidi adjustRightInd snapToGrid spacing ind contextualSpacing mirrorIndents suppressOverlap jc textDirection textAlignment textboxTightWrap outlineLvl divId cnfStyle rPr sectPr pPrChange",
+ "rPr": "rStyle rFonts b bCs i iCs caps smallCaps strike dstrike outline shadow emboss imprint noProof snapToGrid vanish webHidden color spacing w kern position sz szCs highlight u effect bdr shd fitText vertAlign rtl cs em lang eastAsianLayout specVanish oMath",
+ "tblPr": "tblStyle tblpPr tblOverlap bidiVisual tblStyleRowBandSize tblStyleColBandSize tblW jc tblCellSpacing tblInd tblBorders shd tblLayout tblCellMar tblLook tblCaption tblDescription",
+ "tcPr": "cnfStyle tcW gridSpan hMerge vMerge tcBorders shd noWrap tcMar textDirection tcFitText vAlign hideMark",
+}
+def normalize(root):
+    for tag, order in ORDER.items():
+        idx = {n: i for i, n in enumerate(order.split())}
+        for e in root.iter(q(tag)):
+            kids = list(e)
+            seen = {}
+            for k in kids:  # drop duplicate singletons, keep last
+                seen[k.tag] = k
+            kids = [k for k in kids if seen[k.tag] is k]
+            kids.sort(key=lambda k: idx.get(etree.QName(k).localname, 999))
+            for k in list(e): e.remove(k)
+            for k in kids: e.append(k)
+
 def main(src, dst, widths=None):
     tcount = [0]
     shutil.copy(src, dst)
@@ -110,13 +130,17 @@ def main(src, dst, widths=None):
                         tcp.insert(0, el("tcW", type="dxa", w=str(wl[ci])))
                     tcp.append(el("vAlign", val="center"))
                     if ri == 0: tcp.append(el("shd", fill="E6E6E6"))
+                    nrows = len(p.findall(q("tr")))
                     for cp in tc.findall(q("p")):
+                        if ri < nrows - 1:
+                            ppr(cp).append(el("keepNext"))
                         setsp(cp, after="40", before="40", line="240", lineRule="auto")
                         runsz(cp, 20)
                         if ri == 0:
                             for r in cp.iter(q("r")):
                                 rp = r.find(q("rPr"))
                                 if rp.find(q("b")) is None: rp.insert(0, el("b"))
+    normalize(root)
     out = zipfile.ZipFile(dst + ".tmp", "w", zipfile.ZIP_DEFLATED)
     for it in z.infolist():
         data = z.read(it.filename)
