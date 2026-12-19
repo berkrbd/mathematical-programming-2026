@@ -6,7 +6,7 @@ For each directed arc a=(i,j), flow x_a is continuous, cost is c_a, and capacity
 
 **minimize sum_a c_a x_a**, subject to **sum(outgoing x_a) - sum(incoming x_a) = b_i** at every node, and **l_a <= x_a <= u_a** for every arc.
 
-In sparse matrix notation: **min c^T x subject to Bx=b, l<=x<=u**, where B[tail,a]=+1, B[head,a]=-1. The very same MCFInstance and sparse matrix are fed to HiGHS (SciPy interface) and Gurobi (separate license required). **HiGHS dual simplex and HiGHS IPM are NOT two distinct solvers.**
+In sparse matrix notation: **min c^T x subject to Bx=b, l<=x<=u**, where B[tail,a]=+1, B[head,a]=-1. The same MCFInstance and sparse matrix are fed to HiGHS (SciPy interface) and COIN-OR CLP (C interface) in the archived experiments. Gurobi is an optional adapter (separate license required). **HiGHS dual simplex and HiGHS IPM are NOT two distinct solvers.**
 
 ## Required LEMON datasets (do not commit to GitHub)
 
@@ -22,12 +22,14 @@ Parser format: `p min N M`, `n node supply`, `a tail head lower upper cost`, wit
 
 ## Commands (from part3 directory)
 
+The primary HiGHS/CLP reproduction path is [experiments/README.md](experiments/README.md). The initial runner below is for HiGHS / optional Gurobi smoke tests, not the complete CLP experiment suite.
+
 ```bash
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
 python run_experiments.py --data data --out results/highs.csv --solvers highs
 
-# OPTIONAL second solver, requires a valid Gurobi license:
+# OPTIONAL third solver, requires a valid Gurobi license:
 python -m pip install gurobipy
 python run_experiments.py --data data --out results/comparison.csv --solvers highs gurobi --presolve on off --repeats 3
 ```
@@ -39,10 +41,10 @@ The runner writes CSV columns for instance size, solver, algorithm, presolve, to
 - [x] DIMACS parser and common sparse LP formulation
 - [x] HiGHS adapter: dual-simplex, interior-point; Gurobi adapter prepared
 - [x] Unit tests for negative costs, lower bounds, parallel arcs, infeasibility, and parsing
-- [ ] Download and parse three actual LEMON instances
-- [ ] Run the three HiGHS baselines
-- [ ] Run an independent LP solver (Gurobi or e.g. GLPK)
-- [ ] Compare algorithms, presolve, tolerances, solution quality and elapsed times
-- [ ] Write experiment report and prepare brief presentation/demo
+- [x] Initial baseline results for all three LEMON instances archived
+- [x] Independent solver CLP and comparisons across five algorithms, presolve, tolerances, scaling, pricing and crossover archived
+- [x] Archive audit, plots and English report (see [REPORT.md](REPORT.md))
+- [ ] Rerun consolidated HiGHS/CLP suite on original local LEMON files (not available in the analysis environment)
+- [ ] Team review and final presentation/demo
 
 References: IE415 Fall 2026 project_2026.pdf Part III, LEMON data webpage, DIMACS min-cost-flow format, SciPy linprog documentation, Gurobi Python reference.

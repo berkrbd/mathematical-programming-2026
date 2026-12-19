@@ -1,4 +1,4 @@
-# Part III — Minimum Cost Flow: formulation and baseline (13 December 2026)
+# Part III — Minimum Cost Flow: formulation and experiment results (19 December 2026)
 
 ## Common mathematical model
 For a directed network G=(V,E), index each arc separately (including parallel arcs).
@@ -21,7 +21,14 @@ SciPy linprog(method='highs') with sparse incidence matrices and original variab
 
 These are preliminary single-solver results, not independent optimality verification or timing benchmarks.
 
-## Next steps
-Second LP solver (Gurobi proposed, license not verified); optional third solver; compare available algorithms, presolve, termination tolerances, speed and robustness; verify objective and balance/bound violations; write report with inline references. No raw data committed.
+## Completed comparison
+
+- [English report](REPORT.md) — model, experiment design, results, interpretation and limitations.
+- [Reproduction and archive audit](experiments/README.md) — HiGHS and CLP, five methods, 414 runs.
+- [Runtime comparison](experiments/analysis/runtime_comparison.svg) · [presolve/tolerance sensitivity](experiments/analysis/controlled_sensitivity.svg) · [edge-weight strategy](experiments/analysis/edge_weight_strategy.svg).
+- [Controlled summary](experiments/analysis/controlled_summary.csv) · [specific summary](experiments/analysis/specific_summary.csv).
+- [Implementation and setup](IMPLEMENTATION.md).
+
+The archived results contain 405 optimal statuses and nine HiGHS IPM crossover-off status-4 outcomes. All 405 optimal-status records pass the archive consistency and feasibility-residual checks. CLP is the second independent LP solver; Gurobi remains optional and untested. Full solver replay on the original LEMON data, final team review and demo preparation remain pending.
 
 References: course project Part III; LEMON benchmark https://lemon.cs.elte.hu/trac/lemon/wiki/MinCostFlowData ; SciPy linprog documentation https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.linprog.html .

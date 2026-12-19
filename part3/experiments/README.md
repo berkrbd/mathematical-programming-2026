@@ -20,4 +20,14 @@ Three instances; three repetitions per configuration. Controlled suite: HiGHS du
 
 The reference objective values are 141446956, 70160974 and 96472800 respectively for gridgen_8_08a, gridgen_sr_08a and road_flow_01_DC_a. Status 0 is optimal in each recorded interface. In the crossover-off tests SciPy reported status 4 (native HiGHS status Unknown, primal solution infeasible according to the reported message); this does NOT imply that the LP instance itself is infeasible. Missing solutions are retained as missing. The exact numerical cause remains unresolved. The CSV archives were reconstructed from the uploaded tabular results, so formatting and floating-point text precision may differ from the original local files.
 
-Remaining: verify reproduction code, generate plots and write final report with inline references. Gurobi and PDLP are optional future extensions, not part of the reported experiments.
+## Archive audit and reporting (19 December 2026)
+
+Run the analysis independently of raw benchmark data or solver installations:
+
+    python -m pip install matplotlib
+    python analyze.py
+    python analyze.py --no-plots
+
+The audit checks exact configuration/repetition coverage, no duplicates, status counts, finite runtimes, reported feasibility residuals and reference objective agreement. The generated [summary tables and figures](analysis/) are used in the [English report](../REPORT.md).
+
+Validation performed: Python syntax compilation of the Part III code; `reproduce.py --suite baseline --dry-run`, `controlled`, and `specific` plan checks (18, 180, 216 rows); complete archive audit and plot generation. On the archived data 18/18, 180/180 and 207/216 rows respectively return status 0; the other 9 are crossover-off status 4. The archive audit is not an independent recalculation of flow vectors. No fresh full-solver execution was possible in the analysis environment because the LEMON inputs, SciPy and CLP runtime were not available. Run the full suites on the configured machine before the final submission if possible. Gurobi and PDLP remain optional extensions, not part of the reported experiments.

@@ -8,17 +8,8 @@ p.add_argument('--data',default='../data')
 p.add_argument('--out',default='recheck')
 p.add_argument('--suite',choices=['baseline','controlled','specific'],required=True)
 p.add_argument('--resume',action='store_true')
+p.add_argument('--dry-run',action='store_true',help='Print planned configurations without solver dependencies or raw data')
 args=p.parse_args()
-if args.suite!='baseline':
-    for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','BLIS_NUM_THREADS','NUMEXPR_NUM_THREADS'): os.environ[k]='1'
-    if hasattr(os,'sched_getaffinity'): os.sched_setaffinity(0,{min(os.sched_getaffinity(0))})
-import csv,time,warnings,sys
-from pathlib import Path
-import numpy as np
-from scipy.optimize import linprog
-sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
-from mcf import read_dimacs
-from clp_specific import solve_clp
 methods=[('HiGHS','highs-ds'),('HiGHS','highs-ipm'),('CLP','dual'),('CLP','primal'),('CLP','barrier')]
 configs=[]
 if args.suite=='specific':
@@ -34,6 +25,21 @@ else:
     for solver,method in (methods if args.suite=='controlled' else [methods[0],methods[2]]):
         for pre,tol in ([(True,1e-7),(False,1e-7),(True,1e-5),(True,1e-9)] if args.suite=='controlled' else [(True,1e-7)]):
             configs.append((solver,method,pre,tol))
+if args.dry_run:
+    for config in configs:
+        print(*config, sep=' | ')
+    print(f'{len(configs)} configurations x 3 instances x 3 repeats = {len(configs)*9} runs')
+    raise SystemExit(0)
+if args.suite!='baseline':
+    for k in ('OMP_NUM_THREADS','OPENBLAS_NUM_THREADS','MKL_NUM_THREADS','BLIS_NUM_THREADS','NUMEXPR_NUM_THREADS'): os.environ[k]='1'
+    if hasattr(os,'sched_getaffinity'): os.sched_setaffinity(0,{min(os.sched_getaffinity(0))})
+import csv,time,warnings,sys
+from pathlib import Path
+import numpy as np
+from scipy.optimize import linprog
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from mcf import read_dimacs
+from clp_specific import solve_clp
 header=['instance','solver','method']+(['parameter','value'] if args.suite=='specific' else ['presolve','tolerance'])+['repeat','status','objective','balance_error','bound_error','iterations']+(['crossover_iterations','wall_seconds','warnings'] if args.suite=='specific' else ['wall_seconds']+(['cpu_affinity'] if args.suite=='controlled' else []))
 out=Path(args.out);out.mkdir(parents=True,exist_ok=True);dest=out/(args.suite+'.csv')
 done=set()
